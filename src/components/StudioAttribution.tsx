@@ -1,4 +1,4 @@
-import React, { useState } from "react"
+import React, { useState, useEffect } from "react"
 import { MessageSquare, Copy, Check, X, ArrowUpRight } from "lucide-react"
 import { motion, AnimatePresence } from "framer-motion"
 import { soundFx } from "../lib/audioEngine"
@@ -15,6 +15,18 @@ export const StudioAttribution: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false)
   const [copiedDiscord, setCopiedDiscord] = useState(false)
   const [copiedInsta, setCopiedInsta] = useState(false)
+
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setIsOpen(false)
+      }
+    }
+    if (isOpen) {
+      window.addEventListener("keydown", handleKeyDown)
+    }
+    return () => window.removeEventListener("keydown", handleKeyDown)
+  }, [isOpen])
 
   const DISCORD_HANDLE = "R13598og"
   const DISCORD_NAME = "R13598"
@@ -76,7 +88,7 @@ export const StudioAttribution: React.FC = () => {
           onClick={handleOpenModal}
           whileHover={{ scale: 1.05, y: -2 }}
           whileTap={{ scale: 0.96 }}
-          className="group relative flex items-center gap-2.5 px-3.5 py-2 rounded-full liquid-glass text-[#241812] border border-white/80 shadow-xl hover:border-white transition-all cursor-pointer"
+          className="group relative flex items-center gap-2.5 px-4 py-2.5 min-h-[44px] rounded-full liquid-glass text-[#241812] border border-white/80 shadow-xl hover:border-white transition-all cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562]"
         >
           {/* Subtle Glowing Accent Dot */}
           <div className="relative flex items-center justify-center">
@@ -85,7 +97,7 @@ export const StudioAttribution: React.FC = () => {
           </div>
 
           <div className="flex items-center gap-1.5 text-xs font-sans tracking-tight">
-            <span className="text-[#6D5548] font-light">Site by</span>
+            <span className="text-[#4A3528] font-normal">Site by</span>
             <span className="text-[#241812] group-hover:text-[#9A7562] transition-colors font-semibold">
               r13598
             </span>
@@ -96,8 +108,12 @@ export const StudioAttribution: React.FC = () => {
       {/* Subtle Studio Info & Contact Modal in Liquid Glass */}
       <AnimatePresence>
         {isOpen && (
-          <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-[#241812]/70 backdrop-blur-xl overflow-y-auto">
+          <div 
+            onClick={() => setIsOpen(false)}
+            className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-[#241812]/70 backdrop-blur-xl overflow-y-auto"
+          >
             <motion.div
+              onClick={(e) => e.stopPropagation()}
               initial={{ opacity: 0, scale: 0.94, y: 12 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.94, y: 12 }}
@@ -111,7 +127,7 @@ export const StudioAttribution: React.FC = () => {
                   setIsOpen(false)
                 }}
                 aria-label="Close modal"
-                className="absolute top-5 right-5 p-2 rounded-full liquid-glass-pill hover:border-[#9A7562] text-[#241812] transition-all cursor-pointer"
+                className="absolute top-5 right-5 min-w-[44px] min-h-[44px] flex items-center justify-center p-2.5 rounded-full liquid-glass-pill hover:border-[#9A7562] text-[#241812] transition-all cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562]"
               >
                 <X className="w-5 h-5" />
               </button>

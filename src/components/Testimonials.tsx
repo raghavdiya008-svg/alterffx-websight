@@ -19,19 +19,19 @@ export const Testimonials: React.FC = () => {
         <div>
           <div className="inline-flex items-center gap-2 mb-2">
             <Quote className="w-4 h-4 text-[#9A7562]" />
-            <span className="font-light text-base sm:text-lg text-[#6D5548]">
+            <span className="font-medium text-base sm:text-lg text-[#4A3528]">
               Verified Production Delivery & Endorsements
             </span>
           </div>
           <h2 className="font-normal text-4xl sm:text-6xl text-[#241812] tracking-tight">
             Client Reviews
           </h2>
-          <p className="text-[#6D5548] text-base sm:text-lg mt-2 max-w-2xl font-light">
+          <p className="text-[#38271E] text-base sm:text-lg mt-2 max-w-2xl font-normal leading-relaxed">
             Direct feedback and delivery confirmations from clients, creators, and agency leads across Discord and Telegram on turnaround velocity, kinetic typography, and motion design impact.
           </p>
         </div>
 
-        <div className="flex items-center gap-2 text-xs font-sans text-[#241812] font-medium liquid-glass-pill px-4 py-2 rounded-full">
+        <div className="flex items-center gap-2 text-xs font-sans text-[#241812] font-semibold liquid-glass-pill px-4 py-2 rounded-full">
           <CheckCircle2 className="w-4 h-4 text-[#9A7562]" />
           <span>VERIFIED FEEDBACK</span>
         </div>
@@ -62,20 +62,20 @@ export const Testimonials: React.FC = () => {
                       className="w-full h-full object-cover object-top"
                       loading="lazy"
                     />
-                    <div className="absolute top-2.5 right-2.5 liquid-glass-pill px-2.5 py-1 rounded-full text-[10px] font-sans text-[#241812] flex items-center gap-1 font-semibold">
+                    <div className="absolute top-2.5 right-2.5 liquid-glass-pill px-2.5 py-1 rounded-full text-xs font-sans text-[#241812] flex items-center gap-1 font-semibold">
                       <MessageSquare className="w-3 h-3 text-[#9A7562]" />
                       <span>{test.platform || "VERIFIED"}</span>
                     </div>
                   </div>
                 )}
 
-                <div className="flex items-center justify-between text-xs font-mono text-[#6D5548]">
+                <div className="flex items-center justify-between text-xs font-mono text-[#4A3528]">
                   <span className="text-[#9A7562] font-semibold uppercase">{test.company}</span>
-                  <span className="font-light">{test.year}</span>
+                  <span className="font-normal">{test.year}</span>
                 </div>
 
-                {/* Quote in Thin Montserrat */}
-                <p className="font-light italic text-base text-[#241812] leading-relaxed line-clamp-3">
+                {/* Quote in Clean Montserrat */}
+                <p className="font-normal italic text-base text-[#241812] leading-relaxed line-clamp-3">
                   &ldquo;{test.quote}&rdquo;
                 </p>
               </div>

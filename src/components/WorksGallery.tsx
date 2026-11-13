@@ -35,19 +35,19 @@ export const WorksGallery: React.FC<WorksGalleryProps> = ({ onSelectProject, onO
         <div>
           <div className="inline-flex items-center gap-2 mb-2">
             <span className="w-2.5 h-2.5 rounded-full bg-[#9A7562] animate-pulse"></span>
-            <span className="font-light text-sm sm:text-base text-[#6D5548] tracking-wide">
+            <span className="font-medium text-sm sm:text-base text-[#4A3528] tracking-wide">
               FEATURED EDITS & SHOWREEL
             </span>
           </div>
           <h2 className="font-normal text-3xl sm:text-5xl lg:text-6xl text-[#241812] tracking-tight">
             Selected Works & Portfolio
           </h2>
-          <p className="text-[#6D5548] text-base sm:text-lg mt-2 max-w-2xl font-light">
+          <p className="text-[#38271E] text-base sm:text-lg mt-2 max-w-2xl font-normal leading-relaxed">
             Every cut below features real embedded video streams—from 3D commercial animations and kinetic typography to viral retention hooks, gaming edits, and YouTube long form. Click to screen in 4K or launch full theater mode.
           </p>
         </div>
 
-        {/* Category Pills with Smooth Sliding Spring Indicator */}
+        {/* Category Pills with Ergonomic 44px Touch Targets & Spring Indicator */}
         <div className="flex flex-wrap items-center gap-2 p-1.5 rounded-2xl liquid-glass border border-white/60">
           {CATEGORIES.map((cat) => {
             const isActive = activeCategory === cat
@@ -58,10 +58,10 @@ export const WorksGallery: React.FC<WorksGalleryProps> = ({ onSelectProject, onO
                   soundFx.playTick(900)
                   setActiveCategory(cat)
                 }}
-                className={`relative px-3.5 py-1.5 rounded-xl text-xs font-medium tracking-wide transition-colors cursor-pointer select-none ${
+                className={`relative px-4 py-2.5 min-h-[44px] rounded-xl text-xs sm:text-sm font-medium tracking-wide transition-colors cursor-pointer select-none flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562] focus-visible:ring-offset-2 ${
                   isActive
                     ? "text-white font-semibold"
-                    : "text-[#6D5548] hover:text-[#241812]"
+                    : "text-[#4A3528] hover:text-[#241812]"
                 }`}
               >
                 {isActive && (
@@ -142,10 +142,10 @@ export const WorksGallery: React.FC<WorksGalleryProps> = ({ onSelectProject, onO
 
                   {/* Floating Badges */}
                   <div className="absolute top-3 left-3 flex items-center gap-2 z-10">
-                    <span className="px-2.5 py-1 rounded-full bg-black/75 border border-white/20 text-[10px] font-sans text-white font-medium shadow-xs">
+                    <span className="px-2.5 py-1 rounded-full bg-black/75 border border-white/20 text-xs font-sans text-white font-medium shadow-xs">
                       {project.aspectRatio}
                     </span>
-                    <span className="px-2.5 py-1 rounded-full bg-[#9A7562] text-[10px] font-sans font-medium text-white uppercase tracking-wider shadow-xs">
+                    <span className="px-2.5 py-1 rounded-full bg-[#9A7562] text-xs font-sans font-medium text-white uppercase tracking-wider shadow-xs">
                       {project.category}
                     </span>
                   </div>
@@ -162,10 +162,10 @@ export const WorksGallery: React.FC<WorksGalleryProps> = ({ onSelectProject, onO
                             soundFx.playNeuralBurst()
                             onOpenTheater(project)
                           }}
-                          className="px-2.5 py-1 rounded-full bg-black/80 hover:bg-[#9A7562] border border-white/30 text-[11px] font-sans text-[#EDCFB5] hover:text-white font-medium transition-colors cursor-pointer flex items-center gap-1.5 shadow-lg"
+                          className="min-h-[40px] px-3 py-1.5 rounded-full bg-black/80 hover:bg-[#9A7562] border border-white/30 text-xs font-sans text-[#EDCFB5] hover:text-white font-medium transition-colors cursor-pointer flex items-center gap-1.5 shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
                           title="Screen in Theatrical Cinema Mode"
                         >
-                          <Film className="w-3 h-3 text-[#EDCFB5]" />
+                          <Film className="w-3.5 h-3.5 text-[#EDCFB5]" />
                           <span className="hidden sm:inline">Screen Reel</span>
                         </motion.button>
                       </Magnetic>
@@ -185,9 +185,9 @@ export const WorksGallery: React.FC<WorksGalleryProps> = ({ onSelectProject, onO
                               soundFx.playNeuralBurst()
                               onOpenTheater(project)
                             }}
-                            className="px-4 py-2 rounded-2xl bg-[#9A7562] hover:bg-[#86614E] text-white text-xs font-sans font-medium flex items-center gap-2 shadow-2xl border border-white/40 cursor-pointer transition-colors"
+                            className="min-h-[44px] px-4 py-2.5 rounded-2xl bg-[#9A7562] hover:bg-[#86614E] text-white text-xs sm:text-sm font-sans font-medium flex items-center gap-2 shadow-2xl border border-white/40 cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
                           >
-                            <Film className="w-3.5 h-3.5 text-[#EDCFB5]" />
+                            <Film className="w-4 h-4 text-[#EDCFB5]" />
                             <span>Theater Mode</span>
                           </motion.button>
                         </Magnetic>
@@ -212,7 +212,7 @@ export const WorksGallery: React.FC<WorksGalleryProps> = ({ onSelectProject, onO
                 {/* Information Card Body with Montserrat Typography */}
                 <div className="p-6 space-y-4 flex-1 flex flex-col justify-between font-sans">
                   <div className="space-y-2">
-                    <div className="text-xs font-sans text-[#6D5548] font-medium tracking-wide flex items-center justify-between">
+                    <div className="text-xs font-sans text-[#4A3528] font-semibold tracking-wide flex items-center justify-between">
                       <span>{project.client}</span>
                       <span className="text-[#9A7562] font-semibold">{project.year}</span>
                     </div>
@@ -222,7 +222,7 @@ export const WorksGallery: React.FC<WorksGalleryProps> = ({ onSelectProject, onO
                       {project.title}
                     </h3>
 
-                    <p className="text-[#6D5548] text-sm leading-relaxed line-clamp-2 font-light">
+                    <p className="text-[#38271E] text-sm leading-relaxed line-clamp-2 font-normal">
                       {project.description}
                     </p>
                   </div>
@@ -233,9 +233,9 @@ export const WorksGallery: React.FC<WorksGalleryProps> = ({ onSelectProject, onO
                       <span className="text-[#9A7562] mr-1.5 font-bold">★</span> {project.keyAccomplishment}
                     </div>
 
-                    <div className="flex items-center justify-between text-xs font-sans font-light text-[#6D5548]">
+                    <div className="flex items-center justify-between text-xs font-sans font-medium text-[#4A3528]">
                       <span>Dir: {project.director}</span>
-                      <span className="text-[#9A7562] flex items-center gap-1 group-hover:translate-x-1 transition-transform font-medium">
+                      <span className="text-[#9A7562] flex items-center gap-1 group-hover:translate-x-1 transition-transform font-semibold">
                         <span>Stream & Inspect</span>
                         <ArrowUpRight className="w-3.5 h-3.5" />
                       </span>

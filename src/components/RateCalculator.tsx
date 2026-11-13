@@ -118,20 +118,20 @@ export const RateCalculator: React.FC<RateCalculatorProps> = () => {
         <div>
           <div className="inline-flex items-center gap-2 mb-2">
             <Calendar className="w-4 h-4 text-[#9A7562]" />
-            <span className="font-light text-sm sm:text-base text-[#6D5548] tracking-wide">
+            <span className="font-semibold text-sm sm:text-base text-[#4A3528] tracking-wide">
               SERVICES & TURNAROUND
             </span>
           </div>
           <h2 className="font-normal text-3xl sm:text-5xl lg:text-6xl text-[#241812] tracking-tight">
             Editing Scope & Turnaround
           </h2>
-          <p className="text-[#6D5548] text-base sm:text-lg mt-2 max-w-2xl font-light">
+          <p className="text-[#38271E] text-base sm:text-lg mt-2 max-w-2xl font-normal leading-relaxed">
             Fast, reliable turnaround with direct communication. From initial concept and footage review to final export.
           </p>
         </div>
 
         {/* Live Capacity Pill */}
-        <div className="flex items-center gap-2 text-xs font-sans text-[#241812] font-medium liquid-glass-pill px-4 py-2 rounded-full self-start md:self-auto shadow-xs">
+        <div className="flex items-center gap-2 text-xs font-sans text-[#241812] font-semibold liquid-glass-pill px-4 py-2 rounded-full self-start md:self-auto shadow-xs">
           <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
           <span>Accepting new projects this month</span>
         </div>
@@ -158,7 +158,7 @@ export const RateCalculator: React.FC<RateCalculatorProps> = () => {
                     <h3 className="font-normal text-2xl sm:text-3xl text-[#241812] group-hover:text-[#9A7562] transition-colors leading-tight">
                       {tier.title}
                     </h3>
-                    <p className="text-xs sm:text-sm font-sans text-[#6D5548] font-normal">
+                    <p className="text-xs sm:text-sm font-sans text-[#4A3528] font-medium">
                       {tier.subtitle}
                     </p>
                   </div>
@@ -171,12 +171,12 @@ export const RateCalculator: React.FC<RateCalculatorProps> = () => {
 
                 {/* Deliverables List */}
                 <div className="pt-4 border-t border-white/50 space-y-2.5 text-xs font-sans">
-                  <div className="text-[11px] text-[#241812] font-semibold tracking-wide uppercase font-sans">
+                  <div className="text-xs text-[#241812] font-semibold tracking-wide uppercase font-sans">
                     What&rsquo;s included:
                   </div>
                   <div className="grid grid-cols-1 gap-2">
                     {tier.deliverables.map((item, dIdx) => (
-                      <div key={dIdx} className="flex items-start gap-2 text-xs text-[#4A372D]">
+                      <div key={dIdx} className="flex items-start gap-2 text-xs text-[#38271E]">
                         <Check className="w-3.5 h-3.5 text-[#9A7562] shrink-0 mt-0.5" />
                         <span className="font-normal leading-relaxed">{item}</span>
                       </div>
@@ -186,7 +186,7 @@ export const RateCalculator: React.FC<RateCalculatorProps> = () => {
               </div>
 
               {/* Target Audience / Ideal For Tag */}
-              <div className="pt-3 border-t border-white/40 text-[11px] font-sans text-[#6D5548] flex items-center justify-between">
+              <div className="pt-3 border-t border-white/40 text-xs font-sans text-[#4A3528] flex items-center justify-between font-medium">
                 <span className="truncate">Ideal for: {tier.idealFor}</span>
               </div>
             </GlassGlowCard>
@@ -210,13 +210,13 @@ export const RateCalculator: React.FC<RateCalculatorProps> = () => {
             <h3 className="font-normal text-2xl sm:text-4xl text-[#241812]">
               Start a Project via Direct Message
             </h3>
-            <p className="text-sm sm:text-base text-[#6D5548] font-light max-w-2xl">
+            <p className="text-sm sm:text-base text-[#38271E] font-normal max-w-2xl leading-relaxed">
               Skip long web forms. Message Alter directly on Discord or Instagram with your project details, references, or raw Google Drive footage link.
             </p>
           </div>
 
-          <div className="flex items-center gap-2 text-xs font-sans text-[#6D5548] liquid-glass-pill px-3.5 py-1.5 rounded-full shrink-0">
-            <span className="font-medium text-[#241812]">Direct Editor Collaboration</span>
+          <div className="flex items-center gap-2 text-xs font-sans text-[#4A3528] liquid-glass-pill px-3.5 py-1.5 rounded-full shrink-0 font-medium">
+            <span className="font-semibold text-[#241812]">Direct Editor Collaboration</span>
           </div>
         </div>
 
@@ -230,13 +230,13 @@ export const RateCalculator: React.FC<RateCalculatorProps> = () => {
                 <DiscordIcon className="w-6 h-6" />
               </div>
               <div className="space-y-1 min-w-0">
-                <span className="text-[11px] font-mono text-[#6D5548] uppercase tracking-wider block font-semibold">
+                <span className="text-xs font-mono text-[#4A3528] uppercase tracking-wider block font-semibold">
                   DISCORD DIRECT MESSAGE
                 </span>
                 <h4 className="text-xl sm:text-2xl font-normal text-[#241812] truncate">
                   {DISCORD_TAG}
                 </h4>
-                <p className="text-xs text-[#6D5548] font-light leading-relaxed">
+                <p className="text-xs text-[#38271E] font-normal leading-relaxed">
                   Fastest response for project scopes, footage drive links, and 1-on-1 production planning.
                 </p>
               </div>
@@ -249,7 +249,7 @@ export const RateCalculator: React.FC<RateCalculatorProps> = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => soundFx.playNeuralBurst()}
-                  className="w-full py-3 px-4 rounded-xl bg-[#5865F2] hover:bg-[#4752C4] text-white text-xs font-sans font-medium uppercase tracking-wider transition-all flex items-center justify-center gap-1.5 shadow-md active:scale-98 cursor-pointer border border-white/20"
+                  className="w-full py-3.5 px-4 min-h-[44px] rounded-xl bg-[#5865F2] hover:bg-[#4752C4] text-white text-xs font-sans font-medium uppercase tracking-wider transition-all flex items-center justify-center gap-1.5 shadow-md active:scale-98 cursor-pointer border border-white/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5865F2]"
                 >
                   <span>Direct Message on Discord</span>
                   <ArrowUpRight className="w-4 h-4" />
@@ -260,7 +260,7 @@ export const RateCalculator: React.FC<RateCalculatorProps> = () => {
                 <button
                   type="button"
                   onClick={handleCopyDiscord}
-                  className="py-3 px-3.5 rounded-xl liquid-glass hover:bg-white/70 text-[#241812] text-xs font-sans font-medium uppercase tracking-wider transition-all flex items-center gap-1.5 shadow-2xs active:scale-95 cursor-pointer border border-white/60 shrink-0"
+                  className="py-3.5 px-4 min-h-[44px] min-w-[44px] rounded-xl liquid-glass hover:bg-white/70 text-[#241812] text-xs font-sans font-medium uppercase tracking-wider transition-all flex items-center justify-center gap-1.5 shadow-2xs active:scale-95 cursor-pointer border border-white/60 shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562]"
                   title="Copy Discord Tag"
                 >
                   {copiedDiscord ? <Check className="w-4 h-4 text-emerald-600" /> : <Copy className="w-4 h-4 text-[#9A7562]" />}
@@ -277,13 +277,13 @@ export const RateCalculator: React.FC<RateCalculatorProps> = () => {
                 <InstagramIcon className="w-6 h-6" />
               </div>
               <div className="space-y-1 min-w-0">
-                <span className="text-[11px] font-mono text-[#6D5548] uppercase tracking-wider block font-semibold">
+                <span className="text-xs font-mono text-[#4A3528] uppercase tracking-wider block font-semibold">
                   INSTAGRAM DIRECT MESSAGE
                 </span>
                 <h4 className="text-xl sm:text-2xl font-normal text-[#241812] truncate">
                   {INSTA_HANDLE}
                 </h4>
-                <p className="text-xs text-[#6D5548] font-light leading-relaxed">
+                <p className="text-xs text-[#38271E] font-normal leading-relaxed">
                   Direct DM for reels brainstorming, concept feedback, revisions, and rate quotes.
                 </p>
               </div>
@@ -296,7 +296,7 @@ export const RateCalculator: React.FC<RateCalculatorProps> = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => soundFx.playNeuralBurst()}
-                  className="w-full py-3 px-4 rounded-xl bg-[#9A7562] hover:bg-[#86614E] text-white text-xs font-sans font-medium uppercase tracking-wider transition-all flex items-center justify-center gap-1.5 shadow-md active:scale-98 cursor-pointer border border-white/20"
+                  className="w-full py-3.5 px-4 min-h-[44px] rounded-xl bg-[#9A7562] hover:bg-[#86614E] text-white text-xs font-sans font-medium uppercase tracking-wider transition-all flex items-center justify-center gap-1.5 shadow-md active:scale-98 cursor-pointer border border-white/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562]"
                 >
                   <span>Direct Message on Instagram</span>
                   <ArrowUpRight className="w-4 h-4" />
@@ -307,7 +307,7 @@ export const RateCalculator: React.FC<RateCalculatorProps> = () => {
                 <button
                   type="button"
                   onClick={handleCopyInsta}
-                  className="py-3 px-3.5 rounded-xl liquid-glass hover:bg-white/70 text-[#241812] text-xs font-sans font-medium uppercase tracking-wider transition-all flex items-center gap-1.5 shadow-2xs active:scale-95 cursor-pointer border border-white/60 shrink-0"
+                  className="py-3.5 px-4 min-h-[44px] min-w-[44px] rounded-xl liquid-glass hover:bg-white/70 text-[#241812] text-xs font-sans font-medium uppercase tracking-wider transition-all flex items-center justify-center gap-1.5 shadow-2xs active:scale-95 cursor-pointer border border-white/60 shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562]"
                   title="Copy Instagram Handle"
                 >
                   {copiedInsta ? <Check className="w-4 h-4 text-emerald-600" /> : <Copy className="w-4 h-4 text-[#9A7562]" />}

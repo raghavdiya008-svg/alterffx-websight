@@ -84,19 +84,19 @@ export const ColorGradeLoupe: React.FC = () => {
         <div>
           <div className="inline-flex items-center gap-2 mb-2">
             <Sliders className="w-4 h-4 text-[#9A7562]" />
-            <span className="font-light text-base sm:text-lg text-[#6D5548]">
+            <span className="font-semibold text-base sm:text-lg text-[#4A3528]">
               COLOR FINISHING & POST-PRODUCTION
             </span>
           </div>
           <h2 className="font-normal text-4xl sm:text-6xl text-[#241812] tracking-tight">
             Before & After Color Grading
           </h2>
-          <p className="text-[#6D5548] text-base sm:text-lg mt-2 max-w-2xl font-light">
+          <p className="text-[#38271E] text-base sm:text-lg mt-2 max-w-2xl font-normal leading-relaxed">
             Drag the loupe divider across the still frame. The picture stays stationary while revealing the before and after color grade.
           </p>
         </div>
 
-        {/* Profile Selector Buttons in Liquid Glass */}
+        {/* Profile Selector Buttons in Liquid Glass with 44px Touch Targets */}
         <div className="flex items-center gap-2.5">
           {(["kodak", "technicolor", "monochrome"] as const).map((key) => (
             <Magnetic key={key} strength={0.25}>
@@ -105,10 +105,10 @@ export const ColorGradeLoupe: React.FC = () => {
                   soundFx.playTick(1000)
                   setActiveProfile(key)
                 }}
-                className={`px-4 py-2 rounded-xl text-xs font-medium tracking-wide transition-all cursor-pointer ${
+                className={`min-h-[44px] px-4 py-2.5 rounded-xl text-xs sm:text-sm font-medium tracking-wide transition-all cursor-pointer flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562] ${
                   activeProfile === key
                     ? "bg-[#9A7562] text-white shadow-md shadow-[#9A7562]/20 border border-white/30"
-                    : "liquid-glass-pill text-[#6D5548] hover:text-[#241812] hover:border-white/90"
+                    : "liquid-glass-pill text-[#4A3528] hover:text-[#241812] hover:border-white/90"
                 }`}
               >
                 {profiles[key].name.split(" ")[0]}

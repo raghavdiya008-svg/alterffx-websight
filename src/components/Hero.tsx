@@ -101,7 +101,7 @@ export const Hero: React.FC<HeroProps> = ({ onWatchReel, onExploreWorks, onOpenB
                 ALTERFFX
               </span>
               <span className="text-[#B79F93] hidden xs:inline">•</span>
-              <span className="font-light text-sm sm:text-base text-[#6D5548]">
+              <span className="font-medium text-sm sm:text-base text-[#4A3528]">
                 Cinematic Edits &amp; Motion Design
               </span>
             </motion.div>
@@ -117,19 +117,19 @@ export const Hero: React.FC<HeroProps> = ({ onWatchReel, onExploreWorks, onOpenB
             {/* Description Provided by Alter */}
             <motion.p 
               variants={heroItemVariants}
-              className="text-[#6D5548] text-sm sm:text-base lg:text-lg leading-relaxed max-w-xl font-light"
+              className="text-[#38271E] text-sm sm:text-base lg:text-lg leading-relaxed max-w-xl font-normal"
             >
               18-year-old video editor passionate about creating cinematic edits, faceless content, talking-head videos, gaming edits, commercials, music videos, and YouTube Shorts &amp; long-form videos. Always learning, experimenting, and bringing ideas to life through After Effects &amp; Premiere Pro.
             </motion.p>
 
             {/* Studio Guarantee & Capacity Pill */}
-            <motion.div variants={heroItemVariants} className="flex items-center gap-2 text-xs font-sans font-medium text-[#6D5548]">
+            <motion.div variants={heroItemVariants} className="flex items-center gap-2 text-xs font-sans font-medium text-[#4A3528]">
               <span className="w-2 h-2 rounded-full bg-emerald-500"></span>
-              <span className="font-medium text-[#241812]">IMMEDIATE CAPACITY:</span>
-              <span>24-48H FIRST CUT TURNAROUND</span>
+              <span className="font-semibold text-[#241812]">IMMEDIATE CAPACITY:</span>
+              <span className="text-[#38271E]">24-48H FIRST CUT TURNAROUND</span>
             </motion.div>
 
-            {/* Action Buttons with Magnetic Physics */}
+            {/* Action Buttons with Magnetic Physics & Ergonomic Touch Targets */}
             <motion.div variants={heroItemVariants} className="flex flex-col sm:flex-row sm:items-center gap-3 pt-1">
               <Magnetic strength={0.22}>
                 <motion.button
@@ -139,7 +139,7 @@ export const Hero: React.FC<HeroProps> = ({ onWatchReel, onExploreWorks, onOpenB
                     soundFx.playNeuralBurst()
                     onWatchReel()
                   }}
-                  className="w-full sm:w-auto px-6 py-3.5 rounded-2xl bg-[#9A7562] text-white font-medium text-xs sm:text-sm tracking-wide uppercase hover:bg-[#86614E] transition-colors flex items-center justify-center gap-2.5 shadow-lg shadow-[#9A7562]/25 cursor-pointer border border-white/20 group"
+                  className="w-full sm:w-auto px-6 py-3.5 min-h-[46px] rounded-2xl bg-[#9A7562] text-white font-medium text-xs sm:text-sm tracking-wide uppercase hover:bg-[#86614E] transition-colors flex items-center justify-center gap-2.5 shadow-lg shadow-[#9A7562]/25 cursor-pointer border border-white/20 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562] focus-visible:ring-offset-2"
                 >
                   <div className="w-5 h-5 rounded-full bg-white/20 flex items-center justify-center group-hover:scale-110 transition-transform">
                     <Play className="w-3.5 h-3.5 fill-white text-white ml-0.5" />
@@ -156,7 +156,7 @@ export const Hero: React.FC<HeroProps> = ({ onWatchReel, onExploreWorks, onOpenB
                     soundFx.playTick(1000)
                     onExploreWorks()
                   }}
-                  className="w-full sm:w-auto px-6 py-3.5 rounded-2xl liquid-glass hover:bg-white/70 text-[#241812] font-medium text-xs sm:text-sm tracking-wide uppercase transition-colors flex items-center justify-center gap-2 shadow-xs cursor-pointer border border-[#B79F93]/40"
+                  className="w-full sm:w-auto px-6 py-3.5 min-h-[46px] rounded-2xl liquid-glass hover:bg-white/70 text-[#241812] font-medium text-xs sm:text-sm tracking-wide uppercase transition-colors flex items-center justify-center gap-2 shadow-xs cursor-pointer border border-[#B79F93]/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562] focus-visible:ring-offset-2"
                 >
                   <Film className="w-4 h-4 text-[#9A7562]" />
                   <span>Explore Works</span>
@@ -171,7 +171,7 @@ export const Hero: React.FC<HeroProps> = ({ onWatchReel, onExploreWorks, onOpenB
                     soundFx.playTick(1200)
                     onOpenBooking()
                   }}
-                  className="w-full sm:w-auto text-center px-4 py-3 text-[#6D5548] hover:text-[#241812] font-medium text-xs sm:text-sm tracking-wide uppercase transition-colors cursor-pointer rounded-2xl hover:bg-white/40"
+                  className="w-full sm:w-auto text-center px-5 py-3.5 min-h-[46px] text-[#4A3528] hover:text-[#241812] font-medium text-xs sm:text-sm tracking-wide uppercase transition-colors cursor-pointer rounded-2xl hover:bg-white/40 flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562]"
                 >
                   Commission Inquiry
                 </motion.button>

@@ -25,13 +25,13 @@ export const Footer: React.FC<FooterProps> = ({ onNavClick, onOpenBooking }) => 
         {/* Top Call to Action Row in Liquid Glass */}
         <div className="p-8 sm:p-12 rounded-3xl liquid-glass-card flex flex-col md:flex-row md:items-center justify-between gap-8 relative overflow-hidden shadow-2xl">
           <div className="space-y-3 z-10 max-w-xl">
-            <span className="font-light italic text-base text-[#9A7562] block font-semibold">
+            <span className="font-medium italic text-base text-[#9A7562] block font-semibold">
               HAVE A PROJECT IN MIND? LET&rsquo;S CREATE TOGETHER.
             </span>
             <h3 className="font-normal text-3xl sm:text-5xl text-[#241812] tracking-tight leading-tight">
               Ready to elevate your edits to commercial grade?
             </h3>
-            <p className="text-base text-[#6D5548] font-light leading-relaxed">
+            <p className="text-base text-[#38271E] font-normal leading-relaxed">
               Accepting commissions for product commercial animations, gaming montages, faceless high-retention channels, and viral short-form hooks.
             </p>
           </div>
@@ -42,7 +42,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavClick, onOpenBooking }) => 
                 soundFx.playNeuralBurst()
                 onOpenBooking()
               }}
-              className="px-7 py-4 rounded-2xl bg-[#9A7562] text-white font-medium text-xs uppercase tracking-wider hover:bg-[#86614E] transition-all shadow-lg shadow-[#9A7562]/20 flex items-center justify-center gap-2.5 cursor-pointer border border-white/20"
+              className="px-7 py-4 min-h-[46px] rounded-2xl bg-[#9A7562] text-white font-medium text-xs uppercase tracking-wider hover:bg-[#86614E] transition-all shadow-lg shadow-[#9A7562]/20 flex items-center justify-center gap-2.5 cursor-pointer border border-white/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562]"
             >
               <Zap className="w-4 h-4 fill-white" />
               <span>Commission A Cut</span>
@@ -50,7 +50,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavClick, onOpenBooking }) => 
 
             <button
               onClick={handleCopyEmail}
-              className="px-6 py-4 rounded-2xl liquid-glass-pill hover:bg-white/60 text-[#241812] font-medium text-xs uppercase tracking-wider transition-all flex items-center justify-center gap-2.5 cursor-pointer border border-white/60"
+              className="px-6 py-4 min-h-[46px] rounded-2xl liquid-glass-pill hover:bg-white/60 text-[#241812] font-medium text-xs uppercase tracking-wider transition-all flex items-center justify-center gap-2.5 cursor-pointer border border-white/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562]"
             >
               {copied ? <Check className="w-4 h-4 text-[#241812]" /> : <Copy className="w-4 h-4" />}
               <span>{copied ? "Email Copied!" : "connectwithalter@gmail.com"}</span>
@@ -65,41 +65,41 @@ export const Footer: React.FC<FooterProps> = ({ onNavClick, onOpenBooking }) => 
             <div className="flex items-center gap-2.5">
               <span className="w-2.5 h-2.5 rounded-full bg-[#9A7562]"></span>
               <span className="font-normal text-3xl text-[#241812]">ALTER</span>
-              <span className="text-[10px] font-mono text-white px-2 py-0.5 rounded-full bg-[#9A7562] font-semibold">AE24</span>
+              <span className="text-xs font-mono text-white px-2 py-0.5 rounded-full bg-[#9A7562] font-semibold">AE24</span>
             </div>
             
-            <p className="text-[#6D5548] leading-relaxed max-w-sm font-light text-sm">
+            <p className="text-[#38271E] leading-relaxed max-w-sm font-normal text-sm">
               18-year-old video editor passionate about creating cinematic edits, faceless content, talking-head videos, gaming edits, commercials, music videos, and YouTube content in After Effects &amp; Premiere Pro.
             </p>
 
-            <div className="text-xs font-mono text-[#6D5548] flex items-center gap-2 font-medium">
+            <div className="text-xs font-mono text-[#4A3528] flex items-center gap-2 font-semibold">
               <span>MOTION DESIGN & EDITORIAL SUITE</span>
             </div>
           </div>
 
           <div className="md:col-span-8 grid grid-cols-2 sm:grid-cols-3 gap-8">
             <div className="space-y-3">
-              <span className="font-medium text-sm text-[#241812] block tracking-wide">
+              <span className="font-semibold text-sm text-[#241812] block tracking-wide">
                 Portfolio Navigation
               </span>
-              <ul className="space-y-2.5 text-sm font-light">
+              <ul className="space-y-2.5 text-sm font-normal text-[#4A3528]">
                 <li>
-                  <button onClick={() => onNavClick("works")} className="hover:text-[#241812] transition-colors cursor-pointer">
+                  <button onClick={() => onNavClick("works")} className="hover:text-[#241812] transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562] rounded">
                     Sample Videos
                   </button>
                 </li>
                 <li>
-                  <button onClick={() => onNavClick("color-grade")} className="hover:text-[#241812] transition-colors cursor-pointer">
+                  <button onClick={() => onNavClick("color-grade")} className="hover:text-[#241812] transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562] rounded">
                     Color Grade Loupe
                   </button>
                 </li>
                 <li>
-                  <button onClick={() => onNavClick("philosophy")} className="hover:text-[#241812] transition-colors cursor-pointer">
+                  <button onClick={() => onNavClick("philosophy")} className="hover:text-[#241812] transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562] rounded">
                     What I Offer
                   </button>
                 </li>
                 <li>
-                  <button onClick={() => onNavClick("rates")} className="hover:text-[#241812] transition-colors cursor-pointer">
+                  <button onClick={() => onNavClick("rates")} className="hover:text-[#241812] transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562] rounded">
                     Turnaround & Contact
                   </button>
                 </li>
@@ -107,12 +107,12 @@ export const Footer: React.FC<FooterProps> = ({ onNavClick, onOpenBooking }) => 
             </div>
 
             <div className="space-y-3">
-              <span className="font-medium text-sm text-[#241812] block tracking-wide">
+              <span className="font-semibold text-sm text-[#241812] block tracking-wide">
                 Direct Channels
               </span>
-              <ul className="space-y-2.5 text-[#6D5548] text-sm font-normal font-sans">
+              <ul className="space-y-2.5 text-[#4A3528] text-sm font-normal font-sans">
                 <li>
-                  <a href="https://www.instagram.com/alter.ffx/" target="_blank" rel="noopener noreferrer" className="hover:text-[#241812] transition-colors flex items-center gap-1.5">
+                  <a href="https://www.instagram.com/alter.ffx/" target="_blank" rel="noopener noreferrer" className="hover:text-[#241812] transition-colors flex items-center gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562] rounded">
                     <span>Instagram: @alter.ffx</span>
                   </a>
                 </li>
@@ -122,12 +122,12 @@ export const Footer: React.FC<FooterProps> = ({ onNavClick, onOpenBooking }) => 
                   </span>
                 </li>
                 <li>
-                  <span className="text-[#6D5548] flex items-center gap-1.5 text-xs">
+                  <span className="text-[#4A3528] flex items-center gap-1.5 text-xs font-medium">
                     <span>Showreels: Native 4K Streams</span>
                   </span>
                 </li>
                 <li>
-                  <a href="https://paypal.me/Priyanshuraikwar01" target="_blank" rel="noopener noreferrer" className="text-[#9A7562] hover:underline font-semibold text-xs font-sans">
+                  <a href="https://paypal.me/Priyanshuraikwar01" target="_blank" rel="noopener noreferrer" className="text-[#9A7562] hover:underline font-semibold text-xs font-sans focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562] rounded">
                     Paypal: Priyanshu Raikwar
                   </a>
                 </li>
@@ -135,10 +135,10 @@ export const Footer: React.FC<FooterProps> = ({ onNavClick, onOpenBooking }) => 
             </div>
 
             <div className="space-y-3 col-span-2 sm:col-span-1 font-sans">
-              <span className="font-medium text-sm text-[#241812] block tracking-wide">
+              <span className="font-semibold text-sm text-[#241812] block tracking-wide">
                 Core Stack
               </span>
-              <div className="p-4 rounded-2xl liquid-glass-pill space-y-1.5 text-xs font-sans text-[#6D5548] font-normal">
+              <div className="p-4 rounded-2xl liquid-glass-pill space-y-1.5 text-xs font-sans text-[#38271E] font-medium">
                 <div>• Adobe After Effects &amp; Premiere Pro</div>
                 <div>• 3D Camera Compositing</div>
                 <div>• Kinetic Typography Rigging</div>
@@ -150,13 +150,13 @@ export const Footer: React.FC<FooterProps> = ({ onNavClick, onOpenBooking }) => 
         </div>
 
         {/* Bottom Timecode Line */}
-        <div className="border-t border-white/40 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-[#6D5548]">
-          <div className="font-light">
+        <div className="border-t border-white/40 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-[#4A3528]">
+          <div className="font-normal">
             © 2026 ALTER (ALTERFFX). ALL RIGHTS RESERVED.
           </div>
 
           <div className="flex items-center gap-4">
-            <span className="font-light">ENGINE: AFTER EFFECTS 24</span>
+            <span className="font-normal">ENGINE: AFTER EFFECTS 24</span>
             <span>•</span>
             <span className="text-[#9A7562] font-semibold">60.00 FPS DCI MASTER</span>
           </div>

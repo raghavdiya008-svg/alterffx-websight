@@ -1,4 +1,4 @@
-import React, { useState } from "react"
+import React, { useState, useEffect } from "react"
 import { X, Play, Pause, ArrowRight, Sparkles, Film } from "lucide-react"
 import { motion, AnimatePresence } from "framer-motion"
 import { Project } from "../types/editor"
@@ -15,6 +15,16 @@ interface ProjectModalProps {
 export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose, onBookProject, onOpenTheater }) => {
   const [activeTab, setActiveTab] = useState<"edl" | "specs">("edl")
 
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        onClose()
+      }
+    }
+    window.addEventListener("keydown", handleKeyDown)
+    return () => window.removeEventListener("keydown", handleKeyDown)
+  }, [onClose])
+
   if (!project) return null
 
   const sampleEdlCuts = [
@@ -27,21 +37,27 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose, on
 
   return (
     <AnimatePresence>
-      <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 lg:p-8 bg-[#241812]/60 backdrop-blur-xl overflow-y-auto">
+      <div 
+        onClick={onClose}
+        className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 lg:p-8 bg-[#241812]/60 backdrop-blur-xl overflow-y-auto"
+      >
         <motion.div 
+          onClick={(e) => e.stopPropagation()}
           initial={{ opacity: 0, scale: 0.96 }}
           animate={{ opacity: 1, scale: 1 }}
           exit={{ opacity: 0, scale: 0.96 }}
           transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
           className="relative w-full max-w-5xl rounded-3xl liquid-glass-card shadow-2xl overflow-hidden my-auto flex flex-col max-h-[92vh] text-[#241812] border border-white/80"
         >
+          {/* Mobile Sheet Grabber Handle */}
+          <div className="sm:hidden w-10 h-1 bg-[#241812]/20 rounded-full mx-auto mt-2.5 -mb-1" />
           
           {/* Header Bar */}
-          <div className="p-5 sm:p-6 border-b border-white/50 flex items-center justify-between bg-white/40 backdrop-blur-md">
+          <div className="p-4 sm:p-6 border-b border-white/50 flex items-center justify-between bg-white/40 backdrop-blur-md">
             <div className="flex items-center gap-3.5">
               <span className="w-3 h-3 rounded-full bg-[#9A7562]"></span>
               <div>
-                <div className="font-mono text-xs text-[#6D5548] uppercase tracking-wider font-medium">
+                <div className="font-mono text-xs text-[#4A3528] uppercase tracking-wider font-semibold">
                   {project.client} • {project.category}
                 </div>
                 {/* Project Title: Regular Montserrat */}
@@ -58,11 +74,11 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose, on
                     soundFx.playNeuralBurst()
                     onOpenTheater(project)
                   }}
-                  className="px-3.5 py-2 rounded-full liquid-glass-pill hover:border-[#9A7562] text-xs font-mono text-[#241812] flex items-center gap-1.5 transition-all cursor-pointer shadow-2xs"
+                  className="px-4 py-2 min-h-[44px] rounded-full liquid-glass-pill hover:border-[#9A7562] text-xs font-mono text-[#241812] flex items-center gap-1.5 transition-all cursor-pointer shadow-2xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562]"
                   title="Expand to Full Theatrical Screening Mode (Lights Off)"
                 >
                   <Film className="w-3.5 h-3.5 text-[#9A7562]" />
-                  <span className="hidden sm:inline">Cinema Mode</span>
+                  <span className="hidden sm:inline font-medium">Cinema Mode</span>
                 </button>
               )}
 
@@ -72,7 +88,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose, on
                   onClose()
                 }}
                 aria-label="Close modal"
-                className="p-2.5 rounded-full liquid-glass-pill hover:border-[#9A7562] text-[#241812] transition-all cursor-pointer"
+                className="min-w-[44px] min-h-[44px] flex items-center justify-center p-2.5 rounded-full liquid-glass-pill hover:border-[#9A7562] text-[#241812] transition-all cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562]"
               >
                 <X className="w-5 h-5" />
               </button>
@@ -97,40 +113,40 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose, on
             {/* Authentic After Effects Compositing Architecture */}
             <div className="p-5 rounded-2xl liquid-glass-pill space-y-3 font-mono text-xs">
               <div className="flex items-center justify-between text-xs font-mono">
-                <span className="text-[#6D5548] font-light">AFTER EFFECTS COMPOSITING STACK</span>
+                <span className="text-[#4A3528] font-semibold">AFTER EFFECTS COMPOSITING STACK</span>
                 <span className="text-[#9A7562] font-semibold">4K 60.00 FPS DCI</span>
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-[11px]">
-                <div className="p-3 rounded-xl bg-white/40 border border-white/40 flex items-start gap-2.5">
-                  <span className="px-1.5 py-0.5 rounded bg-[#9A7562] text-white font-bold text-[10px]">L01</span>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                <div className="p-3.5 rounded-xl bg-white/40 border border-white/40 flex items-start gap-2.5">
+                  <span className="px-1.5 py-0.5 rounded bg-[#9A7562] text-white font-bold text-xs">L01</span>
                   <div>
                     <div className="font-semibold text-[#241812]">3D Camera Track & Null Rig</div>
-                    <div className="text-[#6D5548] text-[10px] font-light">3D spatial solve with coordinate anchoring for titles & lighting passes</div>
+                    <div className="text-[#4A3528] text-xs font-normal">3D spatial solve with coordinate anchoring for titles & lighting passes</div>
                   </div>
                 </div>
 
-                <div className="p-3 rounded-xl bg-white/40 border border-white/40 flex items-start gap-2.5">
-                  <span className="px-1.5 py-0.5 rounded bg-[#9A7562] text-white font-bold text-[10px]">L02</span>
+                <div className="p-3.5 rounded-xl bg-white/40 border border-white/40 flex items-start gap-2.5">
+                  <span className="px-1.5 py-0.5 rounded bg-[#9A7562] text-white font-bold text-xs">L02</span>
                   <div>
                     <div className="font-semibold text-[#241812]">Dynamic Speed Ramp Matrix</div>
-                    <div className="text-[#6D5548] text-[10px] font-light">Custom velocity curves easing from 300% to 60fps on impact hits</div>
+                    <div className="text-[#4A3528] text-xs font-normal">Custom velocity curves easing from 300% to 60fps on impact hits</div>
                   </div>
                 </div>
 
-                <div className="p-3 rounded-xl bg-white/40 border border-white/40 flex items-start gap-2.5">
-                  <span className="px-1.5 py-0.5 rounded bg-[#9A7562] text-white font-bold text-[10px]">L03</span>
+                <div className="p-3.5 rounded-xl bg-white/40 border border-white/40 flex items-start gap-2.5">
+                  <span className="px-1.5 py-0.5 rounded bg-[#9A7562] text-white font-bold text-xs">L03</span>
                   <div>
                     <div className="font-semibold text-[#241812]">Kinetic Typography Expressions</div>
-                    <div className="text-[#6D5548] text-[10px] font-light">Expression-rigged titles with elastic overshoot & motion blur</div>
+                    <div className="text-[#4A3528] text-xs font-normal">Expression-rigged titles with elastic overshoot & motion blur</div>
                   </div>
                 </div>
 
-                <div className="p-3 rounded-xl bg-white/40 border border-white/40 flex items-start gap-2.5">
-                  <span className="px-1.5 py-0.5 rounded bg-[#9A7562] text-white font-bold text-[10px]">L04</span>
+                <div className="p-3.5 rounded-xl bg-white/40 border border-white/40 flex items-start gap-2.5">
+                  <span className="px-1.5 py-0.5 rounded bg-[#9A7562] text-white font-bold text-xs">L04</span>
                   <div>
                     <div className="font-semibold text-[#241812]">Master Stereo & Sub-Bass Foley</div>
-                    <div className="text-[#6D5548] text-[10px] font-light">Frame-accurate tactile sub hits, risers, and -14.0 LUFS dialogue mixing</div>
+                    <div className="text-[#4A3528] text-xs font-normal">Frame-accurate tactile sub hits, risers, and -14.0 LUFS dialogue mixing</div>
                   </div>
                 </div>
               </div>
@@ -141,7 +157,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose, on
               <h4 className="font-normal text-2xl text-[#241812]">
                 Motion Architecture & Creative Execution
               </h4>
-              <p className="text-base text-[#6D5548] leading-relaxed font-light">
+              <p className="text-base text-[#38271E] leading-relaxed font-normal">
                 {project.description}
               </p>
             </div>

@@ -60,7 +60,7 @@ export function App() {
       <AmbientLiquidBackground />
 
       {/* Top Laboratory Registration Strip */}
-      <div className="relative z-10 w-full bg-white/40 backdrop-blur-md border-b border-white/50 px-4 sm:px-6 py-1.5 text-[10px] font-mono text-[#6D5548] flex items-center justify-between shadow-2xs">
+      <div className="relative z-10 w-full bg-white/40 backdrop-blur-md border-b border-white/50 px-4 sm:px-6 py-2 text-xs font-mono text-[#4A3528] flex items-center justify-between shadow-2xs">
         <div className="flex items-center gap-3">
           <span className="font-semibold text-[#241812]">ALTER STUDIO</span>
           <span>•</span>

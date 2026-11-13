@@ -18,14 +18,14 @@ export const EditingPhilosophy: React.FC = () => {
         <div>
           <div className="inline-flex items-center gap-2 mb-2">
             <Layers className="w-4 h-4 text-[#9A7562]" />
-            <span className="font-light text-base sm:text-lg text-[#6D5548]">
+            <span className="font-medium text-base sm:text-lg text-[#4A3528]">
               Bespoke Motion & Editorial Disciplines
             </span>
           </div>
           <h2 className="font-normal text-4xl sm:text-6xl text-[#241812] tracking-tight">
             Production Specializations
           </h2>
-          <p className="text-[#6D5548] text-base sm:text-lg mt-2 max-w-2xl font-light">
+          <p className="text-[#38271E] text-base sm:text-lg mt-2 max-w-2xl font-normal leading-relaxed">
             Every cut is built in After Effects 24 from the ground up. No pre-made template packs—just bespoke motion rigging, velocity curves, and frame-accurate sound design.
           </p>
         </div>
@@ -59,13 +59,13 @@ export const EditingPhilosophy: React.FC = () => {
                 Product Commercials & 3D Spatial Renders
               </h3>
 
-              <p className="text-[#6D5548] text-sm leading-relaxed font-light">
+              <p className="text-[#38271E] text-sm leading-relaxed font-normal">
                 High-speed velocity easing curves that transition from 300% deceleration straight into photoreal 3D product passes. Camera moves solved in 3D space with coordinate null anchoring so titles and light reflections lock onto the physical subject.
               </p>
             </div>
 
-            <div className="relative z-10 p-3.5 rounded-2xl liquid-glass-pill space-y-1.5 text-xs font-mono text-[#6D5548]">
-              <div className="flex justify-between text-[#241812] font-medium">
+            <div className="relative z-10 p-3.5 rounded-2xl liquid-glass-pill space-y-1.5 text-xs font-mono text-[#4A3528]">
+              <div className="flex justify-between text-[#241812] font-semibold">
                 <span>Velocity Curve:</span>
                 <span className="text-[#9A7562]">Cubic Bezier Easing</span>
               </div>
@@ -98,13 +98,13 @@ export const EditingPhilosophy: React.FC = () => {
                 Gaming Content & Velocity Montages
               </h3>
 
-              <p className="text-[#6D5548] text-sm leading-relaxed font-light">
+              <p className="text-[#38271E] text-sm leading-relaxed font-normal">
                 High-octane gaming edits engineered around micro-frame synchronization. Dynamic time-remapping, velocity impacts, 3D character rotoscoping, screen shakes, and frame-synced sound design that turn gameplay clips into high-energy spectacles.
               </p>
             </div>
 
-            <div className="relative z-10 p-3.5 rounded-2xl liquid-glass-pill space-y-1.5 text-xs font-mono text-[#6D5548]">
-              <div className="flex justify-between text-[#241812] font-medium">
+            <div className="relative z-10 p-3.5 rounded-2xl liquid-glass-pill space-y-1.5 text-xs font-mono text-[#4A3528]">
+              <div className="flex justify-between text-[#241812] font-semibold">
                 <span>Sync Precision:</span>
                 <span className="text-[#9A7562]">1-Frame Beat Snapping</span>
               </div>
@@ -137,13 +137,13 @@ export const EditingPhilosophy: React.FC = () => {
                 Faceless Channels & High-Retention Edits
               </h3>
 
-              <p className="text-[#6D5548] text-sm leading-relaxed font-light">
+              <p className="text-[#38271E] text-sm leading-relaxed font-normal">
                 Visual pacing engineered for channels without talking heads. High-velocity visual pattern interrupts every 3–5 seconds, customized kinetic infographics, animated charts, archival paper tear transitions, and layered soundscapes that hold retention past the 70% threshold.
               </p>
             </div>
 
-            <div className="relative z-10 p-3.5 rounded-2xl liquid-glass-pill space-y-1.5 text-xs font-mono text-[#6D5548]">
-              <div className="flex justify-between text-[#241812] font-medium">
+            <div className="relative z-10 p-3.5 rounded-2xl liquid-glass-pill space-y-1.5 text-xs font-mono text-[#4A3528]">
+              <div className="flex justify-between text-[#241812] font-semibold">
                 <span>Pattern Interrupt:</span>
                 <span className="text-[#9A7562]">Every 3–5 Seconds</span>
               </div>
@@ -176,13 +176,13 @@ export const EditingPhilosophy: React.FC = () => {
                 Kinetic Typography & Expression Rigs
               </h3>
 
-              <p className="text-[#6D5548] text-sm leading-relaxed font-light">
+              <p className="text-[#38271E] text-sm leading-relaxed font-normal">
                 Bespoke title sequences programmed with JavaScript math expressions in After Effects. Elastic overshoots, organic letter-tracking wipes, optical motion blur, and sub-bass impact syncs that command immediate attention.
               </p>
             </div>
 
-            <div className="relative z-10 p-3.5 rounded-2xl liquid-glass-pill space-y-1.5 text-xs font-mono text-[#6D5548]">
-              <div className="flex justify-between text-[#241812] font-medium">
+            <div className="relative z-10 p-3.5 rounded-2xl liquid-glass-pill space-y-1.5 text-xs font-mono text-[#4A3528]">
+              <div className="flex justify-between text-[#241812] font-semibold">
                 <span>Type Physics:</span>
                 <span className="text-[#9A7562]">Elastic Overshoot Math</span>
               </div>
@@ -215,13 +215,13 @@ export const EditingPhilosophy: React.FC = () => {
                 Attention Grabbing Opening Hooks
               </h3>
 
-              <p className="text-[#6D5548] text-sm leading-relaxed font-light">
+              <p className="text-[#38271E] text-sm leading-relaxed font-normal">
                 The first 3 seconds dictate video survival. High-tension intro sequences with 3D spatial reveals, velocity dips, and sensory audio stingers specifically constructed to prevent swiping or clicking off.
               </p>
             </div>
 
-            <div className="relative z-10 p-3.5 rounded-2xl liquid-glass-pill space-y-1.5 text-xs font-mono text-[#6D5548]">
-              <div className="flex justify-between text-[#241812] font-medium">
+            <div className="relative z-10 p-3.5 rounded-2xl liquid-glass-pill space-y-1.5 text-xs font-mono text-[#4A3528]">
+              <div className="flex justify-between text-[#241812] font-semibold">
                 <span>Retention Target:</span>
                 <span className="text-[#9A7562]">0:00–0:05 Lock-in</span>
               </div>
@@ -254,13 +254,13 @@ export const EditingPhilosophy: React.FC = () => {
                 YouTube Long Form & Podcast Dialogue Flow
               </h3>
 
-              <p className="text-[#6D5548] text-sm leading-relaxed font-light">
+              <p className="text-[#38271E] text-sm leading-relaxed font-normal">
                 Multi-cam dialogue editing and storytelling cuts. Rapid camera punch-ins on punchlines, kinetic subtitle placement, contextual B-roll timing, and vocal compression balanced for clear, punchy listening.
               </p>
             </div>
 
-            <div className="relative z-10 p-3.5 rounded-2xl liquid-glass-pill space-y-1.5 text-xs font-mono text-[#6D5548]">
-              <div className="flex justify-between text-[#241812] font-medium">
+            <div className="relative z-10 p-3.5 rounded-2xl liquid-glass-pill space-y-1.5 text-xs font-mono text-[#4A3528]">
+              <div className="flex justify-between text-[#241812] font-semibold">
                 <span>Dialogue Balance:</span>
                 <span className="text-[#9A7562]">-14.0 LUFS Stereo</span>
               </div>
@@ -281,27 +281,27 @@ export const EditingPhilosophy: React.FC = () => {
             <Cpu className="w-4 h-4 text-[#9A7562]" />
             <span className="font-semibold text-[#241812]">WORKSTATION & PRODUCTION SUITE</span>
           </div>
-          <span className="text-[#6D5548] font-light">HARDWARE ACCELERATED RENDER PIPELINE</span>
+          <span className="text-[#4A3528] font-medium">HARDWARE ACCELERATED RENDER PIPELINE</span>
         </div>
 
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-xs font-mono">
           <div className="space-y-1">
-            <span className="text-[#6D5548] block text-[10px]">PRIMARY VFX ENGINE</span>
+            <span className="text-[#4A3528] block text-xs font-medium">PRIMARY VFX ENGINE</span>
             <span className="text-[#241812] font-semibold">After Effects 24 + C4D</span>
           </div>
 
           <div className="space-y-1">
-            <span className="text-[#6D5548] block text-[10px]">COLOR GRADING & FINISH</span>
+            <span className="text-[#4A3528] block text-xs font-medium">COLOR GRADING & FINISH</span>
             <span className="text-[#241812] font-semibold">DaVinci Resolve Studio 19</span>
           </div>
 
           <div className="space-y-1">
-            <span className="text-[#6D5548] block text-[10px]">MOTION & TRACKING PLUGINS</span>
+            <span className="text-[#4A3528] block text-xs font-medium">MOTION & TRACKING PLUGINS</span>
             <span className="text-[#241812] font-semibold">Boris FX Mocha, Deep Glow</span>
           </div>
 
           <div className="space-y-1">
-            <span className="text-[#6D5548] block text-[10px]">AUDIO MASTERING & FOLEY</span>
+            <span className="text-[#4A3528] block text-xs font-medium">AUDIO MASTERING & FOLEY</span>
             <span className="text-[#241812] font-semibold">FabFilter Pro-Q3, -14 LUFS</span>
           </div>
         </div>

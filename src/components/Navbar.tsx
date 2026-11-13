@@ -58,9 +58,9 @@ export const TimecodeTicker = memo(() => {
   }, [])
 
   return (
-    <div ref={containerRef} className="flex items-center gap-2 font-mono text-[10px] text-[#6D5548]">
-      <span className="text-[#6D5548]/70">SMPTE</span>
-      <span ref={spanRef} className="text-[#241812] font-semibold tracking-wider bg-white/60 px-1.5 py-0.5 rounded shadow-2xs">01:24:18:00</span>
+    <div ref={containerRef} className="flex items-center gap-2 font-mono text-xs text-[#4A3528]">
+      <span className="text-[#4A3528]/80 font-medium">SMPTE</span>
+      <span ref={spanRef} className="text-[#241812] font-semibold tracking-wider bg-white/70 px-2 py-0.5 rounded shadow-2xs">01:24:18:00</span>
       <span>•</span>
       <span className="text-[#9A7562] font-semibold">60.00 FPS UHD</span>
     </div>
@@ -124,9 +124,9 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking, onNavClick, onOpe
               soundFx.playTick(1200)
               window.scrollTo({ top: 0, behavior: "smooth" })
             }}
-            className="group flex items-center gap-3 text-left focus:outline-none cursor-pointer"
+            className="group flex items-center gap-3 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562] rounded-xl cursor-pointer"
           >
-            <div className="relative w-9 h-9 rounded-xl liquid-glass flex items-center justify-center group-hover:border-[#9A7562] transition-colors shadow-2xs">
+            <div className="relative w-10 h-10 rounded-xl liquid-glass flex items-center justify-center group-hover:border-[#9A7562] transition-colors shadow-2xs">
               <span className="w-2.5 h-2.5 rounded-full bg-[#9A7562] animate-pulse"></span>
             </div>
             <div>
@@ -134,11 +134,11 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking, onNavClick, onOpe
                 <span className="font-normal text-2xl tracking-tight text-[#241812] group-hover:text-[#9A7562] transition-colors">
                   ALTER
                 </span>
-                <span className="text-[10px] font-mono text-white px-2 py-0.5 rounded-full bg-[#9A7562] font-semibold tracking-wide shadow-2xs">
+                <span className="text-xs font-mono text-white px-2 py-0.5 rounded-full bg-[#9A7562] font-semibold tracking-wide shadow-2xs">
                   AE24
                 </span>
               </div>
-              <span className="hidden sm:block font-light text-xs text-[#6D5548]">
+              <span className="hidden sm:block font-normal text-xs text-[#4A3528]">
                 Motion Design & Editorial Suite
               </span>
             </div>
@@ -160,7 +160,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking, onNavClick, onOpe
                   setHoveredNav(item.id)
                 }}
                 onClick={() => onNavClick(item.id)}
-                className="relative px-3.5 py-1.5 rounded-full text-[#6D5548] hover:text-[#241812] transition-colors cursor-pointer select-none"
+                className="relative px-4 py-2 min-h-[40px] flex items-center justify-center rounded-full text-[#4A3528] hover:text-[#241812] transition-colors cursor-pointer select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562]"
               >
                 {isHovered && (
                   <motion.span
@@ -187,7 +187,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking, onNavClick, onOpe
                 soundFx.playNeuralBurst()
                 onOpenTheater()
               }}
-              className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full liquid-glass-pill hover:border-[#9A7562] text-xs font-mono text-[#241812] transition-colors cursor-pointer shadow-2xs group whitespace-nowrap"
+              className="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[40px] rounded-full liquid-glass-pill hover:border-[#9A7562] text-xs font-mono text-[#241812] transition-colors cursor-pointer shadow-2xs group whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562]"
               title="Launch Theatrical Screening Room (Lights Off)"
             >
               <Film className="w-3.5 h-3.5 text-[#9A7562] group-hover:scale-110 transition-transform" />
@@ -202,16 +202,16 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking, onNavClick, onOpe
             whileTap={{ scale: 0.96 }}
             onClick={handleSoundToggle}
             title={isMuted ? "Play Ambient Cinema BGM" : "Mute Background Music"}
-            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full liquid-glass-pill transition-all cursor-pointer shadow-2xs whitespace-nowrap ${
+            className={`flex items-center justify-center gap-1.5 px-3.5 py-2 min-h-[40px] min-w-[40px] rounded-full liquid-glass-pill transition-all cursor-pointer shadow-2xs whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562] ${
               !isMuted 
                 ? "border-[#9A7562]/60 text-[#241812] bg-[#9A7562]/10" 
-                : "text-[#6D5548] hover:text-[#241812] hover:border-[#9A7562]/40"
+                : "text-[#4A3528] hover:text-[#241812] hover:border-[#9A7562]/40"
             }`}
           >
             {!isMuted ? (
               <>
-                <Volume2 className="w-3.5 h-3.5 text-[#9A7562]" />
-                <span className="hidden sm:inline text-[11px] font-sans font-medium tracking-wide text-[#9A7562]">BGM</span>
+                <Volume2 className="w-4 h-4 text-[#9A7562]" />
+                <span className="hidden sm:inline text-xs font-sans font-medium tracking-wide text-[#9A7562]">BGM</span>
                 <span className="flex items-center gap-0.5 h-3">
                   <motion.span animate={{ scaleY: [0.4, 1, 0.4] }} transition={{ repeat: Infinity, duration: 0.8 }} className="w-0.5 h-2.5 bg-[#9A7562] rounded-full"></motion.span>
                   <motion.span animate={{ scaleY: [0.7, 0.3, 1] }} transition={{ repeat: Infinity, duration: 0.7 }} className="w-0.5 h-3 bg-[#9A7562] rounded-full"></motion.span>
@@ -220,14 +220,14 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking, onNavClick, onOpe
               </>
             ) : (
               <>
-                <VolumeX className="w-3.5 h-3.5 text-[#6D5548]" />
-                <span className="hidden sm:inline text-[11px] font-sans font-medium tracking-wide">BGM</span>
+                <VolumeX className="w-4 h-4 text-[#4A3528]" />
+                <span className="hidden sm:inline text-xs font-sans font-medium tracking-wide">BGM</span>
               </>
             )}
           </motion.button>
 
           {/* Availability Pill */}
-          <div className="hidden xl:flex items-center gap-1.5 px-3 py-1.5 rounded-full liquid-glass-pill text-[11px] font-mono text-[#241812] font-medium whitespace-nowrap">
+          <div className="hidden xl:flex items-center gap-1.5 px-3 py-2 min-h-[40px] rounded-full liquid-glass-pill text-xs font-mono text-[#241812] font-medium whitespace-nowrap">
             <span className="w-1.5 h-1.5 rounded-full bg-[#9A7562] animate-ping"></span>
             <span>OPEN</span>
           </div>
@@ -240,7 +240,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking, onNavClick, onOpe
               soundFx.playTick(1400)
               onOpenBooking()
             }}
-            className="hidden sm:inline-flex group relative items-center gap-2 px-3.5 sm:px-4 py-2 rounded-xl bg-[#9A7562] text-white text-xs font-medium tracking-wide hover:bg-[#86614E] transition-colors shadow-md shadow-[#9A7562]/20 cursor-pointer border border-white/20 whitespace-nowrap"
+            className="hidden sm:inline-flex group relative items-center gap-2 px-4 py-2 min-h-[40px] rounded-xl bg-[#9A7562] text-white text-xs font-medium tracking-wide hover:bg-[#86614E] transition-colors shadow-md shadow-[#9A7562]/20 cursor-pointer border border-white/20 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#9A7562]"
           >
             <Calendar className="w-3.5 h-3.5" />
             <span>Book Edit</span>
@@ -256,7 +256,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking, onNavClick, onOpe
               setMobileMenuOpen(!mobileMenuOpen)
             }}
             aria-label="Toggle navigation menu"
-            className="md:hidden p-2 rounded-xl liquid-glass-pill hover:border-[#9A7562] text-[#241812] transition-colors cursor-pointer"
+            className="md:hidden min-w-[44px] min-h-[44px] flex items-center justify-center p-2.5 rounded-xl liquid-glass-pill hover:border-[#9A7562] text-[#241812] transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562]"
           >
             {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
           </motion.button>
