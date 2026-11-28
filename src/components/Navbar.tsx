@@ -76,7 +76,6 @@ interface NavbarProps {
 
 const NAV_ITEMS = [
   { id: "works", label: "Sample Videos", freq: 900 },
-  { id: "color-grade", label: "Color Grade Loupe", freq: 1000 },
   { id: "philosophy", label: "What I Offer", freq: 1100 },
   { id: "rates", label: "Turnaround & Contact", freq: 1200 },
 ]

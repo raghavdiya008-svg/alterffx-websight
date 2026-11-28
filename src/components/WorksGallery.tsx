@@ -11,13 +11,13 @@ interface WorksGalleryProps {
   onOpenTheater?: (project: Project) => void
 }
 
-const CATEGORIES = ["All Cuts", "Motion Graphics", "YouTube Long Form", "Podcast Edits", "Narrative", "Short Form"]
+const CATEGORIES = ["All", "Commercial", "Faceless", "Podcast", "Gaming", "Motion FX", "Reaction"]
 
 export const WorksGallery: React.FC<WorksGalleryProps> = ({ onSelectProject, onOpenTheater }) => {
-  const [activeCategory, setActiveCategory] = useState("All Cuts")
+  const [activeCategory, setActiveCategory] = useState("All")
   const [hoveredProjectId, setHoveredProjectId] = useState<string | null>(null)
 
-  const filteredProjects = activeCategory === "All Cuts"
+  const filteredProjects = activeCategory === "All"
     ? PROJECTS
     : PROJECTS.filter(p => p.category === activeCategory)
 
@@ -43,7 +43,7 @@ export const WorksGallery: React.FC<WorksGalleryProps> = ({ onSelectProject, onO
             Selected Works & Portfolio
           </h2>
           <p className="text-[#38271E] text-base sm:text-lg mt-2 max-w-2xl font-normal leading-relaxed">
-            Every cut below features real embedded video streams—from 3D commercial animations and kinetic typography to viral retention hooks, gaming edits, and YouTube long form. Click to screen in 4K or launch full theater mode.
+            Sample edits across commercials, faceless content, podcasts, gaming, motion graphics, and reaction cuts. Click any card to watch or open theater mode.
           </p>
         </div>
 
@@ -120,7 +120,7 @@ export const WorksGallery: React.FC<WorksGalleryProps> = ({ onSelectProject, onO
                     decoding="async"
                     loading="lazy"
                     className={`relative z-1 transition-transform duration-500 ease-out group-hover:scale-[1.04] transform-gpu will-change-transform ${
-                      project.aspectRatio.includes("9:16") || project.id === "proj-03" || project.id === "proj-06"
+                      project.aspectRatio.includes("9:16")
                         ? "max-h-full max-w-full object-contain object-center"
                         : "w-full h-full object-cover object-center"
                     }`}
@@ -234,7 +234,7 @@ export const WorksGallery: React.FC<WorksGalleryProps> = ({ onSelectProject, onO
                     </div>
 
                     <div className="flex items-center justify-between text-xs font-sans font-medium text-[#4A3528]">
-                      <span>Dir: {project.director}</span>
+                      <span>By: {project.director}</span>
                       <span className="text-[#9A7562] flex items-center gap-1 group-hover:translate-x-1 transition-transform font-semibold">
                         <span>Stream & Inspect</span>
                         <ArrowUpRight className="w-3.5 h-3.5" />

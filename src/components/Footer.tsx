@@ -89,11 +89,6 @@ export const Footer: React.FC<FooterProps> = ({ onNavClick, onOpenBooking }) => 
                   </button>
                 </li>
                 <li>
-                  <button onClick={() => onNavClick("color-grade")} className="hover:text-[#241812] transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562] rounded">
-                    Color Grade Loupe
-                  </button>
-                </li>
-                <li>
                   <button onClick={() => onNavClick("philosophy")} className="hover:text-[#241812] transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562] rounded">
                     What I Offer
                   </button>

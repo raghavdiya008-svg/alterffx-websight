@@ -3,7 +3,6 @@ import { Navbar, TimecodeTicker } from "./components/Navbar"
 import { Hero } from "./components/Hero"
 import { ClientRoster } from "./components/ClientRoster"
 import { WorksGallery } from "./components/WorksGallery"
-import { ColorGradeLoupe } from "./components/ColorGradeLoupe"
 import { EditingPhilosophy } from "./components/EditingPhilosophy"
 import { Testimonials } from "./components/Testimonials"
 import { RateCalculator } from "./components/RateCalculator"
@@ -101,9 +100,6 @@ export function App() {
           onSelectProject={(proj) => setSelectedProject(proj)}
           onOpenTheater={(proj) => handleOpenTheater(proj)}
         />
-
-        {/* Before / After Color Grade Loupe */}
-        <ColorGradeLoupe />
 
         {/* Editing Philosophy Bento Grid */}
         <EditingPhilosophy />

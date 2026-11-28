@@ -2,7 +2,7 @@ export interface Project {
   id: string
   title: string
   client: string
-  category: "Commercial" | "Narrative" | "Music Video" | "Short Form" | "Motion Graphics" | "YouTube Long Form" | "Podcast Edits" | "Typography"
+  category: "Commercial" | "Narrative" | "Music Video" | "Short Form" | "Motion Graphics" | "YouTube Long Form" | "Podcast Edits" | "Typography" | "Faceless" | "Podcast" | "Gaming" | "Motion FX" | "Reaction"
   year: string
   aspectRatio: string
   duration: string
