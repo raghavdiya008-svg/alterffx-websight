@@ -65,14 +65,14 @@ export const Footer: React.FC<FooterProps> = ({ onNavClick, onOpenBooking }) => 
             <div className="flex items-center gap-2.5">
               <span className="w-2.5 h-2.5 rounded-full bg-[#9A7562]"></span>
               <span className="font-normal text-3xl text-[#241812]">ALTER</span>
-              <span className="text-xs font-mono text-white px-2 py-0.5 rounded-full bg-[#9A7562] font-semibold">AE24</span>
+              <span className="text-xs font-sans text-white px-2 py-0.5 rounded-full bg-[#9A7562] font-semibold">AE24</span>
             </div>
             
             <p className="text-[#38271E] leading-relaxed max-w-sm font-normal text-sm">
               18-year-old video editor passionate about creating cinematic edits, faceless content, talking-head videos, gaming edits, commercials, music videos, and YouTube content in After Effects &amp; Premiere Pro.
             </p>
 
-            <div className="text-xs font-mono text-[#4A3528] flex items-center gap-2 font-semibold">
+            <div className="text-xs font-sans text-[#4A3528] flex items-center gap-2 font-semibold">
               <span>MOTION DESIGN & EDITORIAL SUITE</span>
             </div>
           </div>
@@ -145,7 +145,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavClick, onOpenBooking }) => 
         </div>
 
         {/* Bottom Timecode Line */}
-        <div className="border-t border-white/40 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-[#4A3528]">
+        <div className="border-t border-white/40 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-sans text-[#4A3528]">
           <div className="font-normal">
             © 2026 ALTER (ALTERFFX). ALL RIGHTS RESERVED.
           </div>

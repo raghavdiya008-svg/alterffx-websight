@@ -214,7 +214,7 @@ export const StudioAttribution: React.FC = () => {
                   <span className="w-2 h-2 rounded-full bg-emerald-500"></span>
                   <span className="font-medium text-[#241812]">r13598</span>
                 </span>
-                <span className="text-[11px] font-mono text-[#9A7562]">AVAILABLE FOR SELECT COLLABORATIONS</span>
+                <span className="text-[11px] font-sans text-[#9A7562]">AVAILABLE FOR SELECT COLLABORATIONS</span>
               </div>
 
             </motion.div>

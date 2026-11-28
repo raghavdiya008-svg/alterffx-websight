@@ -69,7 +69,7 @@ export const Testimonials: React.FC = () => {
                   </div>
                 )}
 
-                <div className="flex items-center justify-between text-xs font-mono text-[#4A3528]">
+                <div className="flex items-center justify-between text-xs font-sans text-[#4A3528]">
                   <span className="text-[#9A7562] font-semibold uppercase">{test.company}</span>
                   <span className="font-normal">{test.year}</span>
                 </div>
@@ -86,7 +86,7 @@ export const Testimonials: React.FC = () => {
                   <div className="text-xs font-light text-[#6D5548] mt-0.5">{test.role}</div>
                 </div>
 
-                <div className="w-8 h-8 rounded-full liquid-glass-pill flex items-center justify-center text-xs font-mono text-[#9A7562] font-bold">
+                <div className="w-8 h-8 rounded-full liquid-glass-pill flex items-center justify-center text-xs font-sans text-[#9A7562] font-bold">
                   ✓
                 </div>
               </div>

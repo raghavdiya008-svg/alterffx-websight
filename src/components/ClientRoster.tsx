@@ -25,7 +25,7 @@ export const ClientRoster: React.FC = () => {
             </h3>
           </div>
 
-          <div className="flex items-center gap-2 text-xs font-mono text-[#4A3528] liquid-glass-pill px-3.5 py-1.5 rounded-full self-start md:self-auto font-medium">
+          <div className="flex items-center gap-2 text-xs font-sans text-[#4A3528] liquid-glass-pill px-3.5 py-1.5 rounded-full self-start md:self-auto font-medium">
             <span className="w-2 h-2 rounded-full bg-[#9A7562] animate-pulse"></span>
             <span className="font-semibold text-[#241812]">AFTER EFFECTS 24 PIPELINE</span>
           </div>

@@ -59,7 +59,7 @@ export function App() {
       <AmbientLiquidBackground />
 
       {/* Top Laboratory Registration Strip */}
-      <div className="relative z-10 w-full bg-white/40 backdrop-blur-md border-b border-white/50 px-4 sm:px-6 py-2 text-xs font-mono text-[#4A3528] flex items-center justify-between shadow-2xs">
+      <div className="relative z-10 w-full bg-white/40 backdrop-blur-md border-b border-white/50 px-4 sm:px-6 py-2 text-xs font-sans text-[#4A3528] flex items-center justify-between shadow-2xs">
         <div className="flex items-center gap-3">
           <span className="font-semibold text-[#241812]">ALTER STUDIO</span>
           <span>•</span>
@@ -145,7 +145,7 @@ export function App() {
 
       {/* Floating Toast Feedback Styled as Liquid Glass Tag */}
       {toastMessage && (
-        <div className="fixed bottom-20 right-6 z-50 flex items-center gap-3 px-4 py-3 rounded-2xl liquid-glass text-[#241812] text-xs font-mono shadow-2xl animate-fade-in">
+        <div className="fixed bottom-20 right-6 z-50 flex items-center gap-3 px-4 py-3 rounded-2xl liquid-glass text-[#241812] text-xs font-sans shadow-2xl animate-fade-in">
           <span className="w-2 h-2 rounded-full bg-[#9A7562] animate-ping"></span>
           <span className="font-semibold">{toastMessage}</span>
         </div>

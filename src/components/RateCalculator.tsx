@@ -230,7 +230,7 @@ export const RateCalculator: React.FC<RateCalculatorProps> = () => {
                 <DiscordIcon className="w-6 h-6" />
               </div>
               <div className="space-y-1 min-w-0">
-                <span className="text-xs font-mono text-[#4A3528] uppercase tracking-wider block font-semibold">
+                <span className="text-xs font-sans text-[#4A3528] uppercase tracking-wider block font-semibold">
                   DISCORD DIRECT MESSAGE
                 </span>
                 <h4 className="text-xl sm:text-2xl font-normal text-[#241812] truncate">
@@ -277,7 +277,7 @@ export const RateCalculator: React.FC<RateCalculatorProps> = () => {
                 <InstagramIcon className="w-6 h-6" />
               </div>
               <div className="space-y-1 min-w-0">
-                <span className="text-xs font-mono text-[#4A3528] uppercase tracking-wider block font-semibold">
+                <span className="text-xs font-sans text-[#4A3528] uppercase tracking-wider block font-semibold">
                   INSTAGRAM DIRECT MESSAGE
                 </span>
                 <h4 className="text-xl sm:text-2xl font-normal text-[#241812] truncate">

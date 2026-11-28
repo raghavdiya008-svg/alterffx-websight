@@ -131,15 +131,15 @@ export const CinematicTheater: React.FC<CinematicTheaterProps> = ({
             <div className="relative w-3 h-3 rounded-full bg-[#9A7562] animate-pulse"></div>
             <div>
               <div className="flex items-center gap-2 flex-wrap">
-                <span className="text-xs font-mono text-[#EDCFB5] uppercase tracking-widest font-semibold px-2 py-0.5 rounded bg-[#9A7562]/30 border border-[#9A7562]/50">
+                <span className="text-xs font-sans text-[#EDCFB5] uppercase tracking-widest font-semibold px-2 py-0.5 rounded bg-[#9A7562]/30 border border-[#9A7562]/50">
                   THEATRICAL SCREENING ROOM
                 </span>
                 <span className="text-white/40 text-xs hidden sm:inline">•</span>
-                <span className="text-xs font-mono text-white/70 hidden sm:inline">
+                <span className="text-xs font-sans text-white/70 hidden sm:inline">
                   REEL {String(currentProjectIndex + 1).padStart(2, "0")} OF {String(PROJECTS.length).padStart(2, "0")}
                 </span>
                 <span className="text-white/40 text-xs hidden md:inline">•</span>
-                <span className="text-xs font-mono text-[#EDCFB5] hidden md:inline">
+                <span className="text-xs font-sans text-[#EDCFB5] hidden md:inline">
                   {videoCategory}
                 </span>
               </div>
@@ -158,7 +158,7 @@ export const CinematicTheater: React.FC<CinematicTheaterProps> = ({
                 soundFx.playTick(1000)
                 setShowReelDrawer(!showReelDrawer)
               }}
-              className={`min-h-[44px] px-3.5 py-2 rounded-full text-xs font-mono flex items-center gap-1.5 border transition-all cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562] ${
+              className={`min-h-[44px] px-3.5 py-2 rounded-full text-xs font-sans flex items-center gap-1.5 border transition-all cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562] ${
                 showReelDrawer 
                   ? "bg-[#9A7562] text-white border-white/40" 
                   : "bg-white/10 hover:bg-white/20 text-white/90 border-white/20"
@@ -175,7 +175,7 @@ export const CinematicTheater: React.FC<CinematicTheaterProps> = ({
                 soundFx.playTick(1100)
                 setAspectMode(prev => prev === "16:9" ? "2.39:1" : "16:9")
               }}
-              className="min-h-[44px] px-3.5 py-2 rounded-full bg-white/10 hover:bg-white/20 text-white/90 text-xs font-mono flex items-center gap-1.5 border border-white/20 transition-all cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562]"
+              className="min-h-[44px] px-3.5 py-2 rounded-full bg-white/10 hover:bg-white/20 text-white/90 text-xs font-sans flex items-center gap-1.5 border border-white/20 transition-all cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562]"
               title="Toggle 2.39:1 Cinemascope Letterbox"
             >
               <Monitor className="w-4 h-4 text-[#EDCFB5]" />
@@ -192,7 +192,7 @@ export const CinematicTheater: React.FC<CinematicTheaterProps> = ({
                   return "theater"
                 })
               }}
-              className="min-h-[44px] px-3.5 py-2 rounded-full bg-white/10 hover:bg-white/20 text-white/90 text-xs font-mono flex items-center gap-1.5 border border-white/20 transition-all cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562]"
+              className="min-h-[44px] px-3.5 py-2 rounded-full bg-white/10 hover:bg-white/20 text-white/90 text-xs font-sans flex items-center gap-1.5 border border-white/20 transition-all cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562]"
               title="Cycle Ambient Lighting Mode"
             >
               <span className="w-2 h-2 rounded-full bg-[#EDCFB5]"></span>
@@ -209,7 +209,7 @@ export const CinematicTheater: React.FC<CinematicTheaterProps> = ({
                 soundFx.playTick(1300)
                 setShowHUD(!showHUD)
               }}
-              className="min-h-[44px] min-w-[44px] flex items-center justify-center p-2.5 sm:px-3 sm:py-2 rounded-full bg-white/10 hover:bg-white/20 text-white/90 text-xs font-mono gap-1.5 border border-white/20 transition-all cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562]"
+              className="min-h-[44px] min-w-[44px] flex items-center justify-center p-2.5 sm:px-3 sm:py-2 rounded-full bg-white/10 hover:bg-white/20 text-white/90 text-xs font-sans gap-1.5 border border-white/20 transition-all cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562]"
               title="Toggle Metadata HUD"
             >
               {showHUD ? <EyeOff className="w-4 h-4 text-[#EDCFB5]" /> : <Eye className="w-4 h-4 text-[#EDCFB5]" />}
@@ -222,7 +222,7 @@ export const CinematicTheater: React.FC<CinematicTheaterProps> = ({
                 soundFx.playTick(900)
                 onClose()
               }}
-              className="min-h-[44px] min-w-[44px] flex items-center justify-center p-2.5 sm:px-4 sm:py-2 rounded-full bg-[#9A7562] hover:bg-[#86614E] text-white text-xs font-mono gap-1.5 transition-all cursor-pointer border border-white/20 shadow-lg active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+              className="min-h-[44px] min-w-[44px] flex items-center justify-center p-2.5 sm:px-4 sm:py-2 rounded-full bg-[#9A7562] hover:bg-[#86614E] text-white text-xs font-sans gap-1.5 transition-all cursor-pointer border border-white/20 shadow-lg active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
               aria-label="Exit Cinema Mode"
             >
               <X className="w-4 h-4" />
@@ -252,7 +252,7 @@ export const CinematicTheater: React.FC<CinematicTheaterProps> = ({
                 exit={{ opacity: 0, y: -20 }}
                 className="absolute top-2 left-4 right-4 max-w-5xl mx-auto z-40 bg-black/90 backdrop-blur-2xl rounded-2xl border border-white/20 p-4 shadow-2xl space-y-3"
               >
-                <div className="flex items-center justify-between text-xs font-mono text-white/80 border-b border-white/10 pb-2">
+                <div className="flex items-center justify-between text-xs font-sans text-white/80 border-b border-white/10 pb-2">
                   <div className="flex items-center gap-2">
                     <Film className="w-3.5 h-3.5 text-[#EDCFB5]" />
                     <span className="font-semibold text-white">SELECT REPERTOIRE CUT TO SCREEN</span>
@@ -282,12 +282,12 @@ export const CinematicTheater: React.FC<CinematicTheaterProps> = ({
                             <Check className="w-2.5 h-2.5 stroke-[3]" />
                           </div>
                         )}
-                        <span className="absolute bottom-1 right-1 px-1.5 py-0.5 rounded bg-black/80 text-[9px] font-mono text-white">
+                        <span className="absolute bottom-1 right-1 px-1.5 py-0.5 rounded bg-black/80 text-[9px] font-sans text-white">
                           {p.duration}
                         </span>
                       </div>
                       <div className="text-[11px] font-medium leading-tight truncate">{p.title}</div>
-                      <div className="text-[9px] font-mono text-[#EDCFB5] uppercase mt-0.5 truncate">{p.category}</div>
+                      <div className="text-[9px] font-sans text-[#EDCFB5] uppercase mt-0.5 truncate">{p.category}</div>
                     </button>
                   ))}
                 </div>
@@ -316,7 +316,7 @@ export const CinematicTheater: React.FC<CinematicTheaterProps> = ({
               {/* 2.39:1 Scope Letterbox Matte Overlay (Top bar) */}
               {aspectMode === "2.39:1" && (
                 <div className="absolute top-0 left-0 right-0 h-6 sm:h-10 bg-black z-35 pointer-events-none border-b border-white/10 flex items-center justify-center">
-                  <span className="text-[9px] font-mono text-white/30 tracking-widest uppercase">
+                  <span className="text-[9px] font-sans text-white/30 tracking-widest uppercase">
                     ANAMORPHIC CINEMASCOPE 2.39:1
                   </span>
                 </div>
@@ -338,7 +338,7 @@ export const CinematicTheater: React.FC<CinematicTheaterProps> = ({
               {/* 2.39:1 Scope Letterbox Matte Overlay (Bottom bar) */}
               {aspectMode === "2.39:1" && (
                 <div className="absolute bottom-0 left-0 right-0 h-6 sm:h-10 bg-black z-35 pointer-events-none border-t border-white/10 flex items-center justify-center">
-                  <span className="text-[9px] font-mono text-white/30 tracking-widest uppercase">
+                  <span className="text-[9px] font-sans text-white/30 tracking-widest uppercase">
                     ALTER STUDIO MASTER CUT // AFTER EFFECTS 24
                   </span>
                 </div>
@@ -346,7 +346,7 @@ export const CinematicTheater: React.FC<CinematicTheaterProps> = ({
 
               {/* Cinematic Heads-Up Display (Overlay when active) */}
               {showHUD && (
-                <div className="pointer-events-none absolute bottom-14 left-4 right-4 z-25 flex items-center justify-between text-[11px] font-mono text-white/90 bg-black/80 backdrop-blur-md px-4 py-2.5 rounded-xl border border-white/15 hidden sm:flex">
+                <div className="pointer-events-none absolute bottom-14 left-4 right-4 z-25 flex items-center justify-between text-[11px] font-sans text-white/90 bg-black/80 backdrop-blur-md px-4 py-2.5 rounded-xl border border-white/15 hidden sm:flex">
                   <div className="flex items-center gap-3">
                     <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
                     <span>FORMAT // {videoResolution}</span>
@@ -388,7 +388,7 @@ export const CinematicTheater: React.FC<CinematicTheaterProps> = ({
                   soundFx.playTick(1000 + idx * 50)
                   setActiveChapter(idx)
                 }}
-                className={`p-2.5 rounded-xl text-left border text-xs font-mono transition-all cursor-pointer ${
+                className={`p-2.5 rounded-xl text-left border text-xs font-sans transition-all cursor-pointer ${
                   activeChapter === idx
                     ? "bg-[#9A7562] text-white border-white/40 shadow-md"
                     : "bg-black/60 hover:bg-black/90 text-white/60 border-white/10"
@@ -405,7 +405,7 @@ export const CinematicTheater: React.FC<CinematicTheaterProps> = ({
         {/* Bottom Theatrical Action Docket */}
         <div className="relative z-30 p-4 sm:p-5 border-t border-white/10 bg-black/80 backdrop-blur-xl flex flex-col sm:flex-row items-center justify-between gap-4">
           
-          <div className="flex items-center gap-3 text-xs font-mono text-white/70 text-center sm:text-left">
+          <div className="flex items-center gap-3 text-xs font-sans text-white/70 text-center sm:text-left">
             <span className="w-2 h-2 rounded-full bg-[#9A7562]"></span>
             <div>
               <span className="text-[#EDCFB5] font-semibold">NEED AN EDIT IN THIS TONE?</span>
@@ -417,7 +417,7 @@ export const CinematicTheater: React.FC<CinematicTheaterProps> = ({
           <div className="flex items-center gap-3 w-full sm:w-auto">
             <button
               onClick={handleNextReel}
-              className="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-mono flex items-center justify-center gap-1.5 border border-white/20 transition-all cursor-pointer"
+              className="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-sans flex items-center justify-center gap-1.5 border border-white/20 transition-all cursor-pointer"
             >
               <span>Next Cut</span>
               <ChevronRight className="w-4 h-4" />

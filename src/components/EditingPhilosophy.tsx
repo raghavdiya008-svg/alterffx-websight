@@ -30,7 +30,7 @@ export const EditingPhilosophy: React.FC = () => {
           </p>
         </div>
 
-        <div className="font-mono text-xs uppercase tracking-wider text-[#9A7562] font-semibold self-start md:self-auto liquid-glass-pill px-4 py-2 rounded-full shadow-2xs">
+        <div className="font-sans text-xs uppercase tracking-wider text-[#9A7562] font-semibold self-start md:self-auto liquid-glass-pill px-4 py-2 rounded-full shadow-2xs">
           AFTER EFFECTS 24 PIPELINE
         </div>
       </motion.div>
@@ -51,7 +51,7 @@ export const EditingPhilosophy: React.FC = () => {
           >
             <div className="relative z-10 space-y-3.5">
               <div className="flex items-center justify-between">
-                <span className="font-mono text-xs text-[#9A7562] font-bold tracking-wider">01. Commercial & 3D</span>
+                <span className="font-sans text-xs text-[#9A7562] font-bold tracking-wider">01. Commercial & 3D</span>
                 <Film className="w-4 h-4 text-[#9A7562]" />
               </div>
 
@@ -64,7 +64,7 @@ export const EditingPhilosophy: React.FC = () => {
               </p>
             </div>
 
-            <div className="relative z-10 p-3.5 rounded-2xl liquid-glass-pill space-y-1.5 text-xs font-mono text-[#4A3528]">
+            <div className="relative z-10 p-3.5 rounded-2xl liquid-glass-pill space-y-1.5 text-xs font-sans text-[#4A3528]">
               <div className="flex justify-between text-[#241812] font-semibold">
                 <span>Velocity Curve:</span>
                 <span className="text-[#9A7562]">Cubic Bezier Easing</span>
@@ -90,7 +90,7 @@ export const EditingPhilosophy: React.FC = () => {
           >
             <div className="relative z-10 space-y-3.5">
               <div className="flex items-center justify-between">
-                <span className="font-mono text-xs text-[#9A7562] font-bold tracking-wider">02. Gaming & Montages</span>
+                <span className="font-sans text-xs text-[#9A7562] font-bold tracking-wider">02. Gaming & Montages</span>
                 <Gamepad2 className="w-4 h-4 text-[#9A7562]" />
               </div>
 
@@ -103,7 +103,7 @@ export const EditingPhilosophy: React.FC = () => {
               </p>
             </div>
 
-            <div className="relative z-10 p-3.5 rounded-2xl liquid-glass-pill space-y-1.5 text-xs font-mono text-[#4A3528]">
+            <div className="relative z-10 p-3.5 rounded-2xl liquid-glass-pill space-y-1.5 text-xs font-sans text-[#4A3528]">
               <div className="flex justify-between text-[#241812] font-semibold">
                 <span>Sync Precision:</span>
                 <span className="text-[#9A7562]">1-Frame Beat Snapping</span>
@@ -129,7 +129,7 @@ export const EditingPhilosophy: React.FC = () => {
           >
             <div className="relative z-10 space-y-3.5">
               <div className="flex items-center justify-between">
-                <span className="font-mono text-xs text-[#9A7562] font-bold tracking-wider">03. Faceless & Retention</span>
+                <span className="font-sans text-xs text-[#9A7562] font-bold tracking-wider">03. Faceless & Retention</span>
                 <Eye className="w-4 h-4 text-[#9A7562]" />
               </div>
 
@@ -142,7 +142,7 @@ export const EditingPhilosophy: React.FC = () => {
               </p>
             </div>
 
-            <div className="relative z-10 p-3.5 rounded-2xl liquid-glass-pill space-y-1.5 text-xs font-mono text-[#4A3528]">
+            <div className="relative z-10 p-3.5 rounded-2xl liquid-glass-pill space-y-1.5 text-xs font-sans text-[#4A3528]">
               <div className="flex justify-between text-[#241812] font-semibold">
                 <span>Pattern Interrupt:</span>
                 <span className="text-[#9A7562]">Every 3–5 Seconds</span>
@@ -168,7 +168,7 @@ export const EditingPhilosophy: React.FC = () => {
           >
             <div className="relative z-10 space-y-3.5">
               <div className="flex items-center justify-between">
-                <span className="font-mono text-xs text-[#9A7562] font-bold tracking-wider">04. Kinetic Typography</span>
+                <span className="font-sans text-xs text-[#9A7562] font-bold tracking-wider">04. Kinetic Typography</span>
                 <Type className="w-4 h-4 text-[#9A7562]" />
               </div>
 
@@ -181,7 +181,7 @@ export const EditingPhilosophy: React.FC = () => {
               </p>
             </div>
 
-            <div className="relative z-10 p-3.5 rounded-2xl liquid-glass-pill space-y-1.5 text-xs font-mono text-[#4A3528]">
+            <div className="relative z-10 p-3.5 rounded-2xl liquid-glass-pill space-y-1.5 text-xs font-sans text-[#4A3528]">
               <div className="flex justify-between text-[#241812] font-semibold">
                 <span>Type Physics:</span>
                 <span className="text-[#9A7562]">Elastic Overshoot Math</span>
@@ -207,7 +207,7 @@ export const EditingPhilosophy: React.FC = () => {
           >
             <div className="relative z-10 space-y-3.5">
               <div className="flex items-center justify-between">
-                <span className="font-mono text-xs text-[#9A7562] font-bold tracking-wider">05. Opening Hooks</span>
+                <span className="font-sans text-xs text-[#9A7562] font-bold tracking-wider">05. Opening Hooks</span>
                 <Flame className="w-4 h-4 text-[#9A7562]" />
               </div>
 
@@ -220,7 +220,7 @@ export const EditingPhilosophy: React.FC = () => {
               </p>
             </div>
 
-            <div className="relative z-10 p-3.5 rounded-2xl liquid-glass-pill space-y-1.5 text-xs font-mono text-[#4A3528]">
+            <div className="relative z-10 p-3.5 rounded-2xl liquid-glass-pill space-y-1.5 text-xs font-sans text-[#4A3528]">
               <div className="flex justify-between text-[#241812] font-semibold">
                 <span>Retention Target:</span>
                 <span className="text-[#9A7562]">0:00–0:05 Lock-in</span>
@@ -246,7 +246,7 @@ export const EditingPhilosophy: React.FC = () => {
           >
             <div className="relative z-10 space-y-3.5">
               <div className="flex items-center justify-between">
-                <span className="font-mono text-xs text-[#9A7562] font-bold tracking-wider">06. Long-Form & Podcasts</span>
+                <span className="font-sans text-xs text-[#9A7562] font-bold tracking-wider">06. Long-Form & Podcasts</span>
                 <Mic className="w-4 h-4 text-[#9A7562]" />
               </div>
 
@@ -259,7 +259,7 @@ export const EditingPhilosophy: React.FC = () => {
               </p>
             </div>
 
-            <div className="relative z-10 p-3.5 rounded-2xl liquid-glass-pill space-y-1.5 text-xs font-mono text-[#4A3528]">
+            <div className="relative z-10 p-3.5 rounded-2xl liquid-glass-pill space-y-1.5 text-xs font-sans text-[#4A3528]">
               <div className="flex justify-between text-[#241812] font-semibold">
                 <span>Dialogue Balance:</span>
                 <span className="text-[#9A7562]">-14.0 LUFS Stereo</span>
@@ -276,7 +276,7 @@ export const EditingPhilosophy: React.FC = () => {
 
       {/* Production Suite & Tooling Strip */}
       <div className="rounded-3xl liquid-glass-pill p-6 sm:p-8 border border-white/70 space-y-4">
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs font-mono border-b border-white/40 pb-3">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs font-sans border-b border-white/40 pb-3">
           <div className="flex items-center gap-2">
             <Cpu className="w-4 h-4 text-[#9A7562]" />
             <span className="font-semibold text-[#241812]">WORKSTATION & PRODUCTION SUITE</span>
@@ -284,7 +284,7 @@ export const EditingPhilosophy: React.FC = () => {
           <span className="text-[#4A3528] font-medium">HARDWARE ACCELERATED RENDER PIPELINE</span>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-xs font-mono">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-xs font-sans">
           <div className="space-y-1">
             <span className="text-[#4A3528] block text-xs font-medium">PRIMARY VFX ENGINE</span>
             <span className="text-[#241812] font-semibold">After Effects 24 + C4D</span>

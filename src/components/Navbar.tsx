@@ -58,7 +58,7 @@ export const TimecodeTicker = memo(() => {
   }, [])
 
   return (
-    <div ref={containerRef} className="flex items-center gap-2 font-mono text-xs text-[#4A3528]">
+    <div ref={containerRef} className="flex items-center gap-2 font-sans tabular-nums text-xs text-[#4A3528]">
       <span className="text-[#4A3528]/80 font-medium">SMPTE</span>
       <span ref={spanRef} className="text-[#241812] font-semibold tracking-wider bg-white/70 px-2 py-0.5 rounded shadow-2xs">01:24:18:00</span>
       <span>•</span>
@@ -133,7 +133,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking, onNavClick, onOpe
                 <span className="font-normal text-2xl tracking-tight text-[#241812] group-hover:text-[#9A7562] transition-colors">
                   ALTER
                 </span>
-                <span className="text-xs font-mono text-white px-2 py-0.5 rounded-full bg-[#9A7562] font-semibold tracking-wide shadow-2xs">
+                <span className="text-xs font-sans text-white px-2 py-0.5 rounded-full bg-[#9A7562] font-semibold tracking-wide shadow-2xs">
                   AE24
                 </span>
               </div>
@@ -186,7 +186,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking, onNavClick, onOpe
                 soundFx.playNeuralBurst()
                 onOpenTheater()
               }}
-              className="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[40px] rounded-full liquid-glass-pill hover:border-[#9A7562] text-xs font-mono text-[#241812] transition-colors cursor-pointer shadow-2xs group whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562]"
+              className="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[40px] rounded-full liquid-glass-pill hover:border-[#9A7562] text-xs font-sans text-[#241812] transition-colors cursor-pointer shadow-2xs group whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9A7562]"
               title="Launch Theatrical Screening Room (Lights Off)"
             >
               <Film className="w-3.5 h-3.5 text-[#9A7562] group-hover:scale-110 transition-transform" />
@@ -226,7 +226,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking, onNavClick, onOpe
           </motion.button>
 
           {/* Availability Pill */}
-          <div className="hidden xl:flex items-center gap-1.5 px-3 py-2 min-h-[40px] rounded-full liquid-glass-pill text-xs font-mono text-[#241812] font-medium whitespace-nowrap">
+          <div className="hidden xl:flex items-center gap-1.5 px-3 py-2 min-h-[40px] rounded-full liquid-glass-pill text-xs font-sans text-[#241812] font-medium whitespace-nowrap">
             <span className="w-1.5 h-1.5 rounded-full bg-[#9A7562] animate-ping"></span>
             <span>OPEN</span>
           </div>

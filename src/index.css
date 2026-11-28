@@ -12,7 +12,7 @@
   --color-espresso-muted: #8C7162;
 
   --font-sans: "Montserrat", "Helvetica Neue", -apple-system, Arial, sans-serif;
-  --font-mono: "IBM Plex Mono", monospace;
+  --font-mono: "Montserrat", "Helvetica Neue", -apple-system, Arial, sans-serif;
 }
 
 @layer base {

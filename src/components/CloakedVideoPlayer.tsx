@@ -92,14 +92,14 @@ export const CloakedVideoPlayer: React.FC<CloakedVideoPlayerProps> = ({
               <span className="font-medium text-xs sm:text-sm text-white tracking-wide truncate max-w-[160px] sm:max-w-xs md:max-w-md">
                 {title}
               </span>
-              <span className="hidden md:inline text-white/40 font-mono text-xs">•</span>
+              <span className="hidden md:inline text-white/40 font-sans text-xs">•</span>
               <span className="hidden md:inline-block px-2.5 py-0.5 rounded-full bg-[#9A7562] text-[10px] font-sans text-white uppercase font-medium tracking-wider shrink-0">
                 {category}
               </span>
             </div>
 
             <div className="flex items-center gap-2 shrink-0">
-              <span className="liquid-glass-pill px-2.5 py-1 rounded-full text-[10px] font-mono text-white/90 font-medium hidden sm:flex items-center gap-1.5 border border-white/20">
+              <span className="liquid-glass-pill px-2.5 py-1 rounded-full text-[10px] font-sans text-white/90 font-medium hidden sm:flex items-center gap-1.5 border border-white/20">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
                 <span>AE24 // 4K 60FPS</span>
               </span>
@@ -114,7 +114,7 @@ export const CloakedVideoPlayer: React.FC<CloakedVideoPlayerProps> = ({
           */}
           <div 
             onClick={(e) => e.stopPropagation()}
-            className="absolute bottom-2.5 right-11 sm:right-14 z-30 pointer-events-auto px-2.5 py-1 rounded-md bg-black/90 backdrop-blur-md border border-white/20 text-[10px] font-mono text-[#EDCFB5] font-semibold flex items-center gap-1 shadow-lg cursor-default select-none"
+            className="absolute bottom-2.5 right-11 sm:right-14 z-30 pointer-events-auto px-2.5 py-1 rounded-md bg-black/90 backdrop-blur-md border border-white/20 text-[10px] font-sans text-[#EDCFB5] font-semibold flex items-center gap-1 shadow-lg cursor-default select-none"
           >
             <span>MASTER CUT</span>
           </div>
